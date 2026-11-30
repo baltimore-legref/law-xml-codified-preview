@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="City of Balt., Md., Res. 26-03" codify:doc="City of Baltimore, Md., Charter">
+  <num type="law">26-03</num>
+  <num type="bill">26-0190</num>
+  <heading type="short">Charter Amendment – Procurement Reform</heading>
+  <heading type="long">A Resolution of the Mayor and City Council Concerning Charter Amendment – Procurement Reform</heading>
+  <meta>
+    <stub/>
+    <introduced>2026-05-11</introduced>
+    <effective>2026-12-03</effective>
+    <citations>
+      <citation type="res" url="./adopted/26-03.pdf">Res. 26-03</citation>
+    </citations>
+    <history>
+      <vote date="2026-05-11" reading="first"/>
+      <vote date="2026-06-08" reading="second"/>
+      <adopted>2026-11-03</adopted>
+      <committee>Favorable</committee>
+    </history>
+  </meta>
+  <section codify:applicability="2028-11-07">
+    <prefix>Section</prefix>
+    <num>1</num>
+    <codify:repeal path="VI|§8|(c)" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§8|(c)"/>
+  </section>
+</document>

@@ -1,0 +1,844 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="City of Balt., Md., Res. 26-04" codify:doc="City of Baltimore, Md., Charter">
+  <num type="law">26-04</num>
+  <num type="bill">26-0191</num>
+  <heading type="short">Charter Amendment – Budget, Veto, and Board of Estimates Reform</heading>
+  <heading type="long">A Resolution of the Mayor and City Council Concerning Charter Amendment – Budget, Veto, and Board of Estimates Reform</heading>
+  <meta>
+    <stub/>
+    <introduced>2026-05-11</introduced>
+    <effective>2026-12-03</effective>
+    <citations>
+      <citation type="res" url="./adopted/26-04.pdf">Res. 26-04</citation>
+    </citations>
+    <history>
+      <vote date="2026-05-11" reading="first"/>
+      <vote date="2026-06-08" reading="second"/>
+      <adopted>2026-11-03</adopted>
+      <committee>Favorable</committee>
+    </history>
+  </meta>
+  <section>
+    <prefix>Section</prefix>
+    <num>1</num>
+    <codify:replace path="VI|heading" codified:doc="City of Baltimore, Md., Charter" codified:path="VI">
+      <heading>Budget and Board of Estimates</heading>
+    </codify:replace>
+  </section>
+  <section>
+    <prefix>Section</prefix>
+    <num>2</num>
+    <codify:replace path="III|§15|(e)|(2)" codified:doc="City of Baltimore, Md., Charter" codified:path="III|§15|(e)|(2)">
+      <para>
+        <num>(2)</num>
+        <text>The Mayor shall annually include in the Ordinance of Estimates submitted to the City Council an amount sufficient to fund the General Counsel’s compensation and necessary expenses.</text>
+      </para>
+    </codify:replace>
+    <codify:create-sub-container path="VI" prefix-value="Part" num-value="I" heading-value="Budget" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:remove path="VI|§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:remove path="VI|§4" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§5" num-value="2" after="§1" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2"/>
+    <codify:recodify-section path="VI|§7" num-value="4" after="§3" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4"/>
+    <codify:recodify-section path="VI|§8" num-value="5" after="§4" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§5"/>
+    <codify:recodify-section path="VI|§10" num-value="7" after="§6" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§7"/>
+    <codify:recodify-section path="VI|§11" num-value="8" after="§7" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§8"/>
+    <codify:remove path="VI|§10" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:remove path="VI|§11" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:insert path="VI" after="I" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|II">
+      <container>
+        <prefix>Part</prefix>
+        <num>II</num>
+        <heading>Board of Estimates</heading>
+      </container>
+    </codify:insert>
+    <codify:recodify-section path="VI|§1" num-value="10" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§10"/>
+    <codify:recodify-section path="VI|§3" num-value="1" before="§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1"/>
+    <codify:recodify-section path="VI|§6" num-value="3" after="§2" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§3"/>
+    <codify:recodify-section path="VI|§9" num-value="6" after="§5" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§6"/>
+    <codify:recodify-section path="VI|§18" num-value="9" after="§8" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§9"/>
+    <codify:remove path="VI|§18" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§12" num-value="12" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§12"/>
+    <codify:remove path="VI|I|§12" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§13" num-value="13" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§13"/>
+    <codify:remove path="VI|I|§13" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§14" num-value="14" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§14"/>
+    <codify:remove path="VI|I|§14" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§15" num-value="15" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§15"/>
+    <codify:remove path="VI|I|§15" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§16" num-value="16" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§16"/>
+    <codify:remove path="VI|I|§16" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:recodify-section path="VI|§17" num-value="17" destination-path="VI|II" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§17"/>
+    <codify:remove path="VI|I|§17" warning="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1|annos"/>
+    <codify:insert path="VI|II" after="§10" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§11">
+      <section>
+        <prefix>§</prefix>
+        <num>11</num>
+        <heading>Powers and duties.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>In general.</heading>
+          <text>The Board of Estimates shall:</text>
+          <para>
+            <num>(1)</num>
+            <text>award contracts and supervise all purchasing by the City; and</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>perform duties and exercise powers as may be directed by ordinance.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>To exercise.</heading>
+          <text>The Board shall, to exercise its powers and perform its duties:</text>
+          <para>
+            <num>(1)</num>
+            <text>summon before it the heads of departments, bureaus, or divisions, municipal officers, and members of commissions and boards; and</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>promulgate rules and regulations not inconsistent with the provisions of any ordinance.</text>
+          </para>
+        </para>
+      </section>
+    </codify:insert>
+    <codify:replace path="VI|§1" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§1">
+      <section>
+        <prefix>§</prefix>
+        <num>1</num>
+        <heading>Fiscal year; Budget schedule.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Fiscal year.</heading>
+          <text>The fiscal, budget, and accounting year of the City shall begin on the first day of July and end on the thirtieth day of June in every year unless otherwise provided by law.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Submission to Council.</heading>
+          <text>The Mayor shall submit to the City Council the proposed Ordinance of Estimates for the next fiscal year in the manner required by <cite doc="City of Baltimore, Md., Charter" path="VI|§3">§ 3 {“Adoption of proposed Ordinance of Estimates”} of this Article VI</cite> no later than April 30 each year.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Adoption by Council.</heading>
+          <text>The City Council shall adopt an Ordinance of Estimates at least 8 days prior to the beginning of the fiscal year to which it is applicable.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Veto and override.</heading>
+          <para>
+            <num>(1)</num>
+            <text>Notwithstanding the process for veto and reconsideration of legislation established in <cite doc="City of Baltimore, Md., Charter" path="IV|§5">Article IV, § 5 of this Charter</cite>, the Mayor and City Council shall adopt the Ordinance of Estimates prior to the beginning of the fiscal year to which it is applicable.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>The City Council may not reconsider an item of appropriation contained in the Ordinance of Estimates and vetoed by the Mayor after the start of the fiscal year to which the Ordinance of Estimates is applicable.</text>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VI|§2" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2">
+      <section>
+        <prefix>§</prefix>
+        <num>2</num>
+        <heading>Preparation of proposed Ordinance of Estimates.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Contents.</heading>
+          <text>After receiving the recommendations of the Department of Finance and the Planning Commission, the Mayor shall prepare the proposed Ordinance of Estimates, which shall consist of:</text>
+          <para>
+            <num>(1)</num>
+            <text>an operating budget: estimates for the next fiscal year of the appropriations needed for the operation of each municipal agency and for all other purposes, other than for capital improvements.  These estimates shall state the amounts needed by every municipal agency for each particular program, purpose, activity, or project and the source of funds, if other than general funds, for each.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>a capital budget: estimates of the amounts to be appropriated to each municipal agency for capital improvements in the next fiscal year.  The capital budget proposed by the Mayor also shall include the projects that the Planning Commission includes in the first year of its long-range capital improvement program and the source of funds for all capital improvements.  However, no capital project shall be included in the capital budget portion of the proposed Ordinance of Estimates submitted by the Mayor to the City Council unless the Mayor has received and considered the reports and recommendations of the Planning Commission, the Director of Finance, and the Board of Finance with regard to such capital project.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Contingent fund.</heading>
+          <text>The Mayor may include annually in the proposed Ordinance of Estimates a portion of the General Fund appropriations to be used during the next fiscal year as a contingent fund in case of an emergency or necessity for the expenditure of money in excess of or other than the appropriations regularly passed for any municipal agency.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Recommendations after introduction.</heading>
+          <text>The Director of Finance or the Planning Commission may submit additional recommendations to the City Council after the date the Ordinance of Estimates is introduced by the Council President, but before the passage of the Ordinance of Estimates, for the purpose of providing new information regarding the availability of certain funds for appropriation.</text>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VI|§3" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§3">
+      <section>
+        <prefix>§</prefix>
+        <num>3</num>
+        <heading>Adoption of proposed Ordinance of Estimates.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Adoption, submission, and publication.</heading>
+          <text>The Mayor shall deliver the proposed Ordinance of Estimates to the President of the City Council and contemporaneously make public a copy of the proposed Ordinance of Estimates in a manner accessible to all City residents.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Accompanying materials.</heading>
+          <text>The proposed Ordinance of Estimates that the Mayor submits to the City Council shall be accompanied by the following materials:</text>
+          <para>
+            <num>(1)</num>
+            <text>a breakdown of the amounts stated for each program, purpose, activity, or project of each municipal agency in the proposed operating budget by standard categories of expenditure, for</text>
+            <para>
+              <num>(i)</num>
+              <text>personal services,</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>materials, supplies, and equipment,</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>debt service, and</text>
+            </para>
+            <para>
+              <num>(iv)</num>
+              <text>such other categories as the Mayor may deem advisable.</text>
+              <text>The personal services category shall include the compensation of every officer and salaried employee of the City; provided, however, that the salaries for employees in the same classification who have a uniform salary or salary range may be combined into a single entry, which shall indicate the number of such employees, their aggregate salaries, and the name or title of the classification.</text>
+            </para>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>a comparison by standard categories of expenditures of the appropriations contained in the proposed operating budget with</text>
+            <para>
+              <num>(i)</num>
+              <text>the amounts requested by the municipal agencies in their budget submissions</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>the amounts appropriated for the current fiscal year and</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>the amounts expended in the prior fiscal year;</text>
+            </para>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>detailed information about the sources of funds to meet the aggregate total of the appropriations contained in the proposed Ordinance of Estimates;</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>the long-range capital improvement program adopted by the Board and for each capital project included in the capital budget, the following:</text>
+            <para>
+              <num>(i)</num>
+              <text>a brief description and location,</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>the total estimated cost,</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>the appropriations authorized to date,</text>
+            </para>
+            <para>
+              <num>(iv)</num>
+              <text>the appropriations proposed for the next fiscal year,</text>
+            </para>
+            <para>
+              <num>(v)</num>
+              <text>the appropriations required thereafter to complete the project, and</text>
+            </para>
+            <para>
+              <num>(vi)</num>
+              <text>the estimated additional annual maintenance and operation cost;</text>
+            </para>
+          </para>
+          <para>
+            <num>(5)</num>
+            <text>a statement setting out:</text>
+            <para>
+              <num>(i)</num>
+              <text>the revenues which the City can reasonably expect to receive in the next fiscal year from all existing sources of revenue at existing rates other than the full rate property tax but including amounts believed to be collectible from taxes for prior years and including an estimate of the surplus expected at the end of the current fiscal year;</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>the difference between the revenues expected under (i) above and the total amount of appropriations provided in the proposed Ordinance of Estimates;</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>the estimated taxable basis for the next ensuing fiscal year for the levy of full rate property taxes;</text>
+            </para>
+            <para>
+              <num>(iv)</num>
+              <text>the rate for the levy of full rate property taxes which, given the revenues expected under (i) above, the total appropriations in the proposed Ordinance of Estimates, and the taxable basis, will be necessary to raise sufficient total revenues to cover total anticipated expenditures;</text>
+            </para>
+            <para>
+              <num>(v)</num>
+              <text>new sources of revenue or new rates on existing sources of revenue, and the amounts which can reasonably be expected from each of them, which the Mayor believes should be adopted for the next fiscal year; also the rate for the levy of full rate property taxes which, in view of such new sources of revenue or new rates on existing sources of revenue, will be necessary to bring total expected revenues for the next fiscal year into balance with total anticipated expenditures for the year;</text>
+            </para>
+          </para>
+          <para>
+            <num>(6)</num>
+            <text>a message from the Mayor explaining the major emphasis and objectives of the City’s budget for the next fiscal year;</text>
+          </para>
+          <para>
+            <num>(7)</num>
+            <text>such other information as the Mayor may deem advisable.</text>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VI|§4" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4">
+      <section>
+        <prefix>§</prefix>
+        <num>4</num>
+        <heading>Enactment of Ordinance of Estimates.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Introduction; authorized cuts.</heading>
+          <para>
+            <num>(1)</num>
+            <text>On receipt of the proposed Ordinance of Estimates and the accompanying materials, the President of the City Council shall promptly cause it to be introduced in the City Council, and the Council shall hold public hearings on the proposed Ordinance of Estimates.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>By a majority vote of its members, the City Council may reduce or eliminate any of the amounts in the proposed Ordinance of Estimates, except:</text>
+            <para>
+              <num>(i)</num>
+              <text>amounts fixed by state or federal law;</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>amounts for the Fire Department established by a board of arbitration and included in the proposed Ordinance of Estimates; and</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>amounts for the payment of the interest and principal of the municipal debt.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Increases and additions.</heading>
+          <para>
+            <num>(1)</num>
+            <text>Except as provided in this subsection, the City Council does not have the power to increase the amounts set by the Mayor or to add any amount for any new purpose in the proposed Ordinance of Estimates.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <para>
+              <num>(i)</num>
+              <text>By a majority vote of its members, the City Council may increase items of appropriation within the general fund or add items within the general fund for new purposes provided that:</text>
+              <para>
+                <num>(A)</num>
+                <text>the aggregate amount of the increase does not exceed the aggregate amount by which the City Council has reduced or eliminated from the Ordinance of Estimates under <cite doc="City of Baltimore, Md., Charter" path="VI|§4|(a)">subsection (a) of this section</cite>;</text>
+              </para>
+              <para>
+                <num>(B)</num>
+                <text>the increases authorized by this subsection do not derive from the reduction or elimination of revenue, which by law, contract, or regulation must be used to support appropriations for specific purposes; and</text>
+              </para>
+              <para>
+                <num>(C)</num>
+                <text>an item added for a new purpose is or will be authorized by legislation separate and apart from the Ordinance of Estimates.</text>
+              </para>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>In no event, however, may:</text>
+              <para>
+                <num>(A)</num>
+                <text>the total amount of the Operating Budget or the Capital Budget, as amended by the City Council, exceed the total amount of the Operating Budget or Capital Budget, respectively, as proposed by the Mayor; or</text>
+              </para>
+              <para>
+                <num>(B)</num>
+                <text>any increase or addition be made to or for any item described in subsection (a)(2)(i), (ii), or (iii) of <cite doc="City of Baltimore, Md., Charter" path="VI|§4">this section</cite>.</text>
+              </para>
+            </para>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>Notwithstanding <cite doc="City of Baltimore, Md., Charter" path="VI|§4|(b)|(2)|(ii)|(A)">subsection (b)(2)(ii)(A) of this section</cite>, by a majority vote of its members, the City Council may increase items of appropriation or add any amount for any new purpose in the proposed Ordinance of Estimates as may be recommended by the Director of Finance or the Planning Commission under <cite doc="City of Baltimore, Md., Charter" path="VI|§2|(c)">§ 2(c) of this Article</cite>.</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>If the carrying out of a particular program, purpose, activity, or project depends on action by a body other than the City, the City Council may insert a specific provision in the proposed Ordinance of Estimates making the appropriation for the particular program, purpose, activity, or project contingent on that action.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Revenue ordinances.</heading>
+          <para>
+            <num>(1)</num>
+            <heading>Council to enact.</heading>
+            <para>
+              <num>(i)</num>
+              <text>The City Council shall enact such revenue ordinances as are necessary to produce sufficient expected revenues, as estimated by the Mayor, to cover the total anticipated expenditures in the Ordinance of Estimates.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>The Council may adopt revenue sources or revenue rates other than those proposed by the Mayor and in each such instance the estimate of the revenue to be yielded by such a source or rate shall be made by the Department of Finance.</text>
+            </para>
+          </para>
+          <para>
+            <num>(2)</num>
+            <heading>Property tax.</heading>
+            <para>
+              <num>(i)</num>
+              <text>The Department of Finance shall, taking into account any reductions and eliminations made by the City Council in the anticipated expenditures contained in the proposed Ordinance of Estimates and the revenues to be derived from all existing sources and from any new sources or new rates enacted by the City Council, certify to the Council the difference between the anticipated expenditures for the next fiscal year contained in the Ordinance of Estimates and all expected revenues other than from full rate property taxes.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>The Department of Finance shall then state all rates for the levy of full rate property taxes sufficient to realize the amount required to meet the said difference and the ordinance making the annual levy of full rate property taxes shall fix all rates not less than that stated by the Department of Finance so that it shall not be necessary at any time for the City to create a floating debt to meet any deficiency, and it shall not be lawful for the City to create a floating debt for any such purpose.</text>
+            </para>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VI|§5" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§5">
+      <section>
+        <prefix>§</prefix>
+        <num>5</num>
+        <heading>Deficiencies; Supplementary appropriations.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Deficiencies.</heading>
+          <text>No temporary loan shall be authorized or made to pay any deficiency arising from a failure to realize sufficient income from all sources to meet the amounts provided in the Ordinance of Estimates, but the City may temporarily borrow money for its use in anticipation of the receipts of taxes levied for any year.  In case of any such deficiency the Board of Estimates shall effect reductions (which need not be pro rata) in appropriations other than those for the payment of the principal and interest of the City debt and such amounts as are fixed by law and contained in the Ordinance of Estimates, except to the extent that the City Council shall, upon the recommendation of the Board of Estimates, enact an ordinance which shall supply revenues to meet all or any part of such deficiency.  No emergency loan shall be made except in accordance with the provisions of <cite doc="Md. Const." path="XI">Article XI of the Constitution of Maryland</cite>.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Supplementary appropriations — when authorized.</heading>
+          <para>
+            <num>(1)</num>
+            <text>Except as provided herein, the Ordinance of Estimates shall include all the moneys to be appropriated by the City for all purposes for the fiscal year for which the ordinance is applicable.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>Additional appropriations are permitted during the fiscal year only in the following circumstances and under the following conditions:</text>
+            <para>
+              <num>(i)</num>
+              <heading>Excess revenues.</heading>
+              <text>Revenues from any source other than the full rate property tax and other taxes imposed under the authority of <cite doc="City of Baltimore, Md., Charter" path="II">Article II</cite>, in excess of or in addition to those relied on by the Department of Finance in determining the tax levy required to balance the budget, may be made available for expenditure by the municipal agency responsible for the production of those revenues by a supplementary appropriation ordinance recommended to the City Council by the Director of Finance or the Planning Commission, duly passed by the City Council by a majority vote of its members and approved by the Mayor.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <heading>Unanticipated grants.</heading>
+              <text>Grants from private or governmental sources that could not be expected with reasonable certainty at the time of the formulation of the proposed Ordinance of Estimates may be made available to the appropriate municipal agency for expenditure by a supplementary appropriation ordinance recommended to the City Council by the Director of Finance or the Planning Commission, duly passed by the City Council by a majority vote of its members and approved by the Mayor.</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <heading>Material changes; new programs.</heading>
+              <text>Further appropriations for programs included in the proposed Ordinance of Estimates made necessary by a material change in circumstances, or additional appropriations for new programs that could not reasonably be anticipated at the time of the formulation of the proposed Ordinance of Estimates may be made available to the appropriate municipal agency for expenditure by a supplementary appropriation ordinance recommended to the City Council by the Director of Finance or the Planning Commission, duly passed by the City Council by a vote of three-fourths of its members and approved by the Mayor.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Supplementary appropriations – Requisites of ordinance.</heading>
+          <text>Every such further or additional appropriation shall be embodied in a separate ordinance limited to a single program, purpose, activity or project therein stated, and each such supplementary appropriation ordinance shall also, anything contained in the Charter to the contrary notwithstanding, provide the revenue necessary to pay the appropriation by a source, other than the full rate property tax, imposed under the authority of <cite doc="City of Baltimore, Md., Charter" path="II">Article II</cite>.  The revenue shall be levied and collected as directed in the ordinance.  The estimate of the revenues to be derived from any source proposed in a supplementary appropriation ordinance shall be made by the Director of Finance.</text>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VI|§6" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§6">
+      <section>
+        <prefix>§</prefix>
+        <num>6</num>
+        <heading>Uses of appropriations.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>In general.</heading>
+          <text>Following the passage of the Ordinance of Estimates and the enactment of the revenue measures necessary to achieve a balance between expected revenues and anticipated expenditures for the next fiscal year the sums contained in the Ordinance of Estimates shall, after the beginning of the fiscal year to which it is applicable, be and become appropriated for the purposes therein named.</text>
+          <text>No appropriation provided for in the Ordinance of Estimates shall be used for any purpose other than that named in that ordinance, except:</text>
+          <para>
+            <num>(1)</num>
+            <text>the Board of Estimates may increase the amount for a particular program, purpose, activity, or project or introduce an amount for a new program, purpose, activity or project by transferring thereto amounts already appropriated to that agency; and</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>upon the recommendation of the Board of Estimates, the City Council by ordinance may authorize the transfer of an appropriation contained in the Ordinance of Estimates from one municipal agency to another municipal agency;</text>
+            <text>provided, however, that new or different amounts for capital projects from those stated in the capital budget portion of the Ordinance of Estimates shall not be authorized unless the Board of Estimates has received and considered the reports and recommendations thereon of the Planning Commission and the Director of Finance.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Expenditure schedule.</heading>
+          <text>Upon the authorization of the Board of Estimates and under procedures established by the Board, the Director of Finance shall establish an expenditure schedule, applicable to any or all municipal agencies whenever, in the opinion of the Board, financial conditions warrant such budgetary allotments.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Carry-overs; Lapses.</heading>
+          <para>
+            <num>(1)</num>
+            <text>Appropriations contained in the Ordinance of Estimates for a particular program, purpose, activity, or project may, upon the recommendation of the head of the municipal agency concerned and the Director of Finance, and with the approval of the Board of Estimates, be carried over to fiscal years subsequent to the one for which the appropriation is initially made if necessary to accomplish that program, purpose, activity, or project.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>Funds encumbered for contracts, projects or other actual commitments and funds dedicated by any act of Congress or by State law or by the terms of any private grant to some specific purpose shall be carried over to the next fiscal year.</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>All appropriations not so carried over shall lapse at the end of the fiscal year from which made, except as provided in paragraph (4) of this subsection.</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>Any balance remaining in the fund of the water, sanitary wastewater, or stormwater utility (under <cite doc="City of Baltimore, Md., Charter" path="VI|§9">Section 9 of this article</cite>) at the end of the fiscal year shall remain to the credit of that utility fund.</text>
+          </para>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Surpluses.</heading>
+          <para>
+            <num>(1)</num>
+            <text>In case of any surplus arising in any fiscal year by reason of an excess of revenue over the expenditures (including any appropriation carried over) for that year, the surplus shall become a part of the general revenue of the City and shall be available for the general expenditures of the City for the next fiscal year, in accordance with the Ordinance of Estimates for that year.  An estimate of the surplus shall be made by the Director of Finance and included in expected revenues for the next year.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>However, any surplus or retained earnings of the water, sanitary wastewater, or stormwater utility fund (under <cite doc="City of Baltimore, Md., Charter" path="VI|§9">§ 9 of this article</cite>) at the end of the fiscal year shall remain to the credit of that utility and the estimate of that balance shall be included in that utility’s budget for the next year as an estimated receipt.</text>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VI|§7" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§7">
+      <section>
+        <prefix>§</prefix>
+        <num>7</num>
+        <heading>Salaries.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>In-term increases or decreases — in general.</heading>
+          <para>
+            <num>(1)</num>
+            <text>In preparing the Ordinance of Estimates, the Mayor may increase or decrease the salaries of all municipal officers, except:</text>
+            <para>
+              <num>(i)</num>
+              <text>the elected officials subject to <cite doc="City of Baltimore, Md., Charter" path="VII">Article VII</cite>, §§ <cite doc="City of Baltimore, Md., Charter" path="VII|§117">117</cite> through <cite doc="City of Baltimore, Md., Charter" path="VII|§125">125</cite> of this Charter; and</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>the appointed municipal officers who serve as  members of the Board of Estimates,</text>
+            </para>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>If the salary of an appointed municipal officer is so increased or decreased, it may not again be increased or decreased, as the case may be, during that officer’s term.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>In-term increases or decreases — Board members.</heading>
+          <para>
+            <num>(1)</num>
+            <text>The Mayor and City Council may, by ordinance, increase or decrease the salaries of the appointed municipal officers who serve as members of the Board of Estimates.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>If the salary of an appointed municipal officer on the Board is so increased or decreased, it may not again be increased or decreased, as the case may be, during that officer’s term.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Employment contingent on appropriation.</heading>
+          <text>No person shall be appointed or employed as a paid municipal officer or employee unless an appropriation to cover that person’s compensation is included in the Ordinance of Estimates;</text>
+          <text>provided, however, that this provision shall not apply to:</text>
+          <para>
+            <num>(1)</num>
+            <text>appointments or employments approved by resolution of the Board of Estimates, where funds are available for payment of the designated compensation; and</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>persons whose appointment or employment is to be made and whose compensation is to be fixed by the Board of School Commissioners as provided in <cite doc="City of Baltimore, Md., Charter" path="VII|§63">Section 63 of Article VII</cite>.</text>
+          </para>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Increases beyond Ordinance of Estimates.</heading>
+          <text>Except in cases of promotion, the salary or compensation of no officer or employee of the City shall be increased beyond that set forth in the materials accompanying the proposed Ordinance of Estimates unless the increase be approved by the Board of Estimates upon the recommendation of the head of the agency concerned, and funds therefor are available in the appropriation allotted in the Ordinance of Estimates to the agency in question;</text>
+          <text>provided, however, that the Board of Estimates may adopt rules and regulations governing increments to be granted to employees whose classifications call for an annual increment until the maximum of such classification is reached;</text>
+          <text>provided, further, that nothing in this provision shall affect the power conferred by <cite doc="City of Baltimore, Md., Charter" path="VII|§63">Section 63 of Article VII</cite> upon the Board of School Commissioners.</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <heading>Payment intervals.</heading>
+          <text>The salaries of all municipal officers and employees, whether or not fixed by the Charter, shall be paid at such intervals, but not less frequently than semi-monthly, as the Board of Estimates may determine from time to time.</text>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VI|§8" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§8">
+      <section>
+        <prefix>§</prefix>
+        <num>8</num>
+        <heading>Procurement.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Authority of City Council.</heading>
+          <text>By ordinance passed by two-thirds of the City Council members, the Mayor and City Council shall set the dollar thresholds for:</text>
+          <para>
+            <num>(1)</num>
+            <text>contracts that must be formally advertised; and</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>contracts that must be approved by the Board of Estimates.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Effective date of threshold amounts.</heading>
+          <text>Threshold amounts set by Ordinance shall remain in effect until different amounts have been set by Ordinance under <cite doc="City of Baltimore, Md., Charter" path="VI|§8">this section</cite>.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Bid awards.</heading>
+          <para>
+            <num>(1)</num>
+            <para>
+              <num>(i)</num>
+              <text>All bids made to the City in response to the formal advertising procedures contained in <cite doc="City of Baltimore, Md., Charter" path="VI|§8">this section</cite>, for materials, supplies, equipment, services, or public works, or for any other purpose, unless otherwise provided in the Charter, shall be opened by the Board of Estimates.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>After opening the bids, the Board of Estimates shall award the contract, as an entirety to the lowest responsive and responsible bidder or by items to the respective lowest responsive and responsible bidders, or in the case of Requests for Proposals to the highest scoring responsive and responsible bidder, or shall reject all bids.  However, whenever alternative bids are invited for two or more different things, then, after all bids have been opened, the Board may select the particular item that will be procured, and shall award the contract to the lowest responsive and responsible bidder or in the case of Requests for Proposals to the highest scoring responsive and responsible bidder for that particular item.</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>In the event of tie bids, the using agency, with written notice to the Department of Finance, shall make a written recommendation and report to the Board of Estimates setting forth all pertinent considerations and the reasons for its recommendation.  The Board, after also considering the recommendation of the Department of Finance, may then award the contract in its discretion, as long as the total cost to the City does not exceed the amount of the tie bid.</text>
+            </para>
+            <para>
+              <num>(iv)</num>
+              <text>Once filed, bids are irrevocable.</text>
+            </para>
+            <para>
+              <num>(v)</num>
+              <text>Any recommendation that is made by any municipal agency to the Board of Estimates as to the appropriate award to be made by the Board is advisory only and not binding on the Board.</text>
+            </para>
+            <para>
+              <num>(vi)</num>
+              <text>Notwithstanding the competitive bid provisions of this Charter, the Board of Estimates may adopt rules and regulations that establish uniform procedures for providing, on a neighborhood service, neighborhood public work, or neighborhood public improvement contract, limited bid preferences to responsive and responsible bidders who are residents of, or have their principal places of business in, that neighborhood.</text>
+            </para>
+          </para>
+          <para>
+            <num>(2)</num>
+            <para>
+              <num>(i)</num>
+              <text>All bids for construction contracts let for the Department of Public Works, the Department of General Services, and the Department of Transportation and any other contracts for public works shall be accompanied by a check or bid bond.  For all other contracts, the Director of Finance shall implement policies and procedures to determine whether a bid bond is required for a contract, the term and face value of the bond, and the manner in which the bond shall be provided and refunded.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Except as otherwise provided in this paragraph (2), the check shall be a certified check of the bidder, a bank cashier’s check, or a bank treasurer’s check, drawn on a clearing house bank.  The check shall be in an amount provided by ordinance, by the bid specifications, or by an order or regulation of the using agency.  In the case of bid checks of $5,000 or less, the check may be of any type drawn on any banking institution of the United States.</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>The bid bond shall be in the form and amount provided by the rules and regulations of the Board of Estimates, and shall be filed by the bidder with the Department of Finance.</text>
+            </para>
+          </para>
+          <para>
+            <num>(3)</num>
+            <para>
+              <num>(i)</num>
+              <text>The successful bidder promptly shall execute a formal contract, to be approved as to its form, terms, and conditions by the City Solicitor.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>For all construction contracts let for the Department of Public Works, the Department of General Services, and the Department of Transportation and any other contracts for public works , the bidder shall execute and deliver to the Mayor a good and sufficient performance bond, irrevocable letter of credit, or certification that the successful bidder meets the requirements under the City’s self-insurance program for performance coverage.  For all other contracts, the Director of Finance shall implement policies and procedures to determine whether a performance bond is required for a contract, the term and face value of the bond, and the manner in which the bond shall be provided.</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>The bond, letter of credit, or certification shall be:</text>
+              <para>
+                <num>1.</num>
+                <text>in an amount equal to the full contract price;  or</text>
+              </para>
+              <para>
+                <num>2.</num>
+                <text>for each year in a multi-year contract (other than a construction contract), in an amount equal to the estimated contract price for that year, as determined by the Director of Finance.</text>
+              </para>
+            </para>
+            <para>
+              <num>(iv)</num>
+              <text>Any successful bidder who fails to execute promptly and properly the required contract, performance bond, irrevocable letter of credit, or certification, as applicable, shall forfeit the amount deposited, or an equivalent amount under the bid bond.  This amount shall be taken and considered as liquidated damages and not as penalty for the bidder’s failure.</text>
+            </para>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>When the successful bidder executes the contract and, if required, the performance bond, the bid checks shall be returned to all bidders or the equivalent amounts charged against their bid bond shall be released.  If the City has deposited bid checks, the City shall reimburse these bidders in the amounts of the bid checks.</text>
+          </para>
+          <para>
+            <num>(5)</num>
+            <text>If a bidder is not required to file a bid bond under the policies and procedures adopted by the Director of Finance and the bidder  fails to execute and perform any contract awarded to that bidder, the exempted bidder shall forfeit the right to bid on any future City contract for a period of time determined by the Board of Estimates, and shall be liable for any costs incurred by the City as a result of the default.</text>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VI|§9" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§9">
+      <section>
+        <prefix>§</prefix>
+        <num>9</num>
+        <heading>Water, sanitary wastewater, and stormwater utilities.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>To be separate enterprises.</heading>
+          <para>
+            <num>(1)</num>
+            <text>Water, sanitary wastewater, and stormwater utilities each shall be conducted as a separate enterprise.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>Each of the utilities shall be financially self-sustaining and shall be operated without profit or loss to the other funds or programs of the City.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Utility budgets; Agency budget estimates.</heading>
+          <para>
+            <num>(1)</num>
+            <text>Separate budgets, which shall include estimates of revenue and expense for the ensuing fiscal year, shall be prepared annually for the water, sanitary wastewater, and stormwater utilities.   The actions of the Board of Estimates and the City Council on the utilities’ budgets are subject to <cite doc="City of Baltimore, Md., Charter" path="VI|§9">this section</cite>.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>The budget estimates of each agency of the City shall include items for the use of services provided by the water, sanitary wastewater, and stormwater utilities, as applicable.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Interfund and other borrowing.</heading>
+          <text>Nothing in <cite doc="City of Baltimore, Md., Charter" path="VI|§9">this section</cite> prevents the following, if otherwise in accordance with law:</text>
+          <para>
+            <num>(1)</num>
+            <text>interfund cash borrowings between the water, sanitary wastewater, and stormwater utilities to meet temporary cash requirements; or</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>borrowings by these utilities from the General Fund or any other fund of the City.</text>
+          </para>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Transfer of employees.</heading>
+          <text>Nothing in <cite doc="City of Baltimore, Md., Charter" path="VI|§9">this section</cite> prevents:</text>
+          <para>
+            <num>(1)</num>
+            <text>the transfer or assignment of employees from one utility to another utility or to any department, board, commission, or agency of the City; or</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>the division of employees’ time among the utilities or between a utility and any department, board, commission, or agency of the City.</text>
+          </para>
+        </para>
+        <para>
+          <num>(e)</num>
+          <heading>Supplemental legislation.</heading>
+          <text>The Mayor and City Council may enact, from time to time, ordinances not inconsistent with this Charter, as necessary or desirable to implement the provisions of <cite doc="City of Baltimore, Md., Charter" path="VI|§9">this section</cite>.</text>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="VII|§8" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§8">
+      <section>
+        <prefix>§</prefix>
+        <num>8</num>
+        <heading>Department of Finance: Budget preparation.</heading>
+        <text>The Department shall prepare the preliminary operating budget for the consideration of the Mayor, shall make reports and recommendations on the capital budget and capital improvement program, and shall otherwise participate in the making of the proposed Ordinance of Estimates.</text>
+      </section>
+    </codify:replace>
+    <codify:replace path="VII|§9" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§9">
+      <section>
+        <prefix>§</prefix>
+        <num>9</num>
+        <heading>Department of Finance: Budget administration.</heading>
+        <text>The Director shall implement the Ordinance of Estimates.  In the interest of economy and efficiency, the Director shall survey the administration and organization of municipal agencies to support the Director’s recommendations to the Mayor on the budget requests of the agencies and the Director’s reports to the Mayor on measures which might be taken to improve the organization and administration of City government.</text>
+      </section>
+    </codify:replace>
+    <codify:replace path="VII|§53|(g)" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§53|(g)">
+      <para>
+        <num>(g)</num>
+        <heading>Decision – Implementation.</heading>
+        <text>The decision of the majority of the board of arbitration thus established shall be final and binding upon the Mayor and City Council of Baltimore and upon the certified employee organizations involved in the proceedings.  No appeal therefrom shall be allowed.  Such decision shall constitute a mandate to the Mayor of Baltimore City in respect to such matters which can be remedied administratively by him, and as a mandate to the Board of Estimates and the City Council with respect to matters which require legislative action necessary to implement the decision of the Board of Arbitration.</text>
+        <text>With respect to matters which require legislative action for implementation, such legislation shall be enacted within forty-five days following the date of the arbitration decision.</text>
+        <text>With respect to salaries and wage scales, the amounts determined by the final decision of the Board of Arbitration shall be included in the proposed Ordinance of Estimates in accordance with <cite doc="City of Baltimore, Md., Charter" path="VI|§2|(a)">Article VI, Section 2(a)</cite>, shall not be reduced by the City Council in accordance with <cite doc="City of Baltimore, Md., Charter" path="VI|§4|(a)">Article VI, Section 4(a)</cite>, and shall be adopted by the Board of Estimates as the salary and wage scales for employees of the Fire Department.</text>
+      </para>
+    </codify:replace>
+    <codify:replace path="VII|§72|(j)" codified:doc="City of Baltimore, Md., Charter" codified:path="VII|§72|(j)">
+      <para>
+        <num>(j)</num>
+        <text>shall submit for the consideration of the Mayor a recommended capital budget for inclusion in the Ordinance of Estimates, a recommended long-range capital improvement program, and a report explaining both, all of which shall be made public.</text>
+      </para>
+    </codify:replace>
+    <codify:replace path="X|§5|(c)" codified:doc="City of Baltimore, Md., Charter" codified:path="X|§5|(c)">
+      <para>
+        <num>(c)</num>
+        <heading>Submission.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The budget approved by the advisory board pursuant to <cite doc="City of Baltimore, Md., Charter" path="X|§5|(b)">subsection (b) of this section</cite> shall be the Office budget the advisory board recommends to the Mayor.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The advisory board, on behalf of the Office of the Inspector General, shall submit the recommended budget for the Mayor’s consideration in assembling the Ordinance of Estimates.</text>
+        </para>
+      </para>
+    </codify:replace>
+    <codify:annotation doc="City of Baltimore, Md., Charter" delay="50" path="VI|§2" type="Editor's Notes" codify:applicability="2026-12-03" history="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§2">Res. 26-04 repealed former § 2 {“Powers and duties”} of this Article and renumbered former § 5 as this § 2. Section 3 of that Resolution delays each repeal until the next General Election (November 7, 2028), or until the passage of an ordinance or promulgation of a regulation governing the subject matter, whichever is sooner. This edition omits former § 2 as of December 3, 2026, because this section takes its number, and new <cite doc="City of Baltimore, Md., Charter" path="VI|§11">§ 11</cite> {“Powers and duties”} covers its subject.</codify:annotation>
+    <codify:annotation doc="City of Baltimore, Md., Charter" delay="50" path="VI|§4" type="Editor's Notes" codify:applicability="2026-12-03" history="false" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§4">Res. 26-04 repealed former § 4 {“Assistance from Finance Director and Planning Commission”} of this Article and renumbered former § 7 as this § 4. Section 3 of that Resolution delays each repeal until the next General Election (November 7, 2028), or until the passage of an ordinance or promulgation of a regulation governing the subject matter, whichever is sooner. This edition omits former § 4 as of December 3, 2026, because this section takes its number.</codify:annotation>
+  </section>
+  <section codify:applicability="2028-11-07">
+    <prefix>Section</prefix>
+    <num>3</num>
+    <codify:repeal path="VI|II|§12" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§12"/>
+    <codify:repeal path="VI|II|§13" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§13"/>
+    <codify:repeal path="VI|II|§14" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§14"/>
+    <codify:repeal path="VI|II|§15" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§15"/>
+    <codify:repeal path="VI|II|§16" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§16"/>
+    <codify:repeal path="VI|II|§17" codified:doc="City of Baltimore, Md., Charter" codified:path="VI|§17"/>
+  </section>
+  <section codify:applicability="2028-12-05">
+    <prefix>Section</prefix>
+    <num>4</num>
+    <codify:replace path="IV|§5" codified:doc="City of Baltimore, Md., Charter" codified:path="IV|§5">
+      <section>
+        <prefix>§</prefix>
+        <num>5</num>
+        <heading>Approval or veto of legislation.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Delivery to Mayor; Approval.</heading>
+          <text>All ordinances or resolutions duly passed by the City Council, after being properly certified by the President of the City Council as having been so passed, shall be delivered by the Clerk of the Council to the Mayor for approval.  The date of delivery shall be noted on the ordinances or resolutions and, when approved by the Mayor, they shall become ordinances or resolutions of the City.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Veto; Return to Council.</heading>
+          <para>
+            <num>(1)</num>
+            <heading>In general.</heading>
+            <text>If the Mayor does not approve of an ordinance or resolution passed by the City Council, the Mayor shall return it with written objections to the City Council within 2 meetings, not more than one of which shall occur in any one calendar week, of the City Council after the delivery of the ordinance or resolution to the Mayor.</text>
+            <text>Under no circumstance shall the Mayor have fewer than 14 calendar days to return an ordinance or resolution to the City Council.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <heading>Exception for items of appropriation.</heading>
+            <text>Notwithstanding <cite doc="City of Baltimore, Md., Charter" path="IV|§5|(b)|(1)">paragraph (1) of this subsection</cite>, following approval by the City Council, if the Mayor does not approve the Ordinance of Estimates or an item of appropriation contained therein, the Mayor shall return it with written objections to the City Council within 4 calendar days after the delivery of the Ordinance of Estimates to the Mayor.</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <heading>Reconsideration by Council.</heading>
+            <text>On receipt, the Mayor’s objections shall be read promptly to the Council and entered on its Journal.  The Council may proceed to reconsider and vote on the ordinance or resolution at any time within 2 City Council meetings after receipt of the Mayor’s objections.</text>
+            <text>Under no circumstance shall the City Council have fewer than 14 calendar days to reconsider an ordinance or resolution returned to the City Council by the Mayor.</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <heading>New Council term.</heading>
+            <text>Notwithstanding <cite doc="City of Baltimore, Md., Charter" path="IV|§5|(b)|(3)">paragraph (3) of this subsection</cite>, no vetoed ordinance or resolution may be reconsidered by a City Council that has been newly-elected and sworn since the passage of the vetoed ordinance or resolution.</text>
+          </para>
+          <para>
+            <num>(5)</num>
+            <heading>Pass on reconsideration.</heading>
+            <text>If the ordinance or resolution, after reconsideration, is again passed by the City Council by a vote of two-thirds of its members, it becomes an ordinance or resolution of the City.  In these cases, after the reconsideration, the votes on the question of the passage of the ordinance or resolution over the veto of the Mayor shall be determined by yeas and nays, and the names of the persons voting for and against passage of the ordinance or resolution over the veto of the Mayor shall be entered on the Journal of the City Council.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>No action by Mayor.</heading>
+          <text>If an ordinance or resolution duly passed by the City Council shall not be returned by the Mayor to the City Council within two meetings, no more than one of which shall occur in any one calendar week, after it shall have been delivered to the Mayor, it shall become an ordinance or resolution of the City in the same manner as if the Mayor had approved it, unless the City Council by an adjournment sine die, or for a period exceeding one month, shall prevent its return, in which case it shall not be law.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Items of appropriation.</heading>
+          <text>If an ordinance or resolution duly passed by the City Council shall embrace different items of appropriation, the Mayor may approve the provisions thereof relating to one or more items of appropriation and disapprove the others, and in such case those the Mayor shall approve shall become effective and those which the Mayor shall not approve shall be reconsidered by the City Council, and shall become effective if again passed over the veto of the Mayor by the vote as above prescribed for the passage over the veto of the Mayor.</text>
+        </para>
+      </section>
+    </codify:replace>
+  </section>
+</document>
