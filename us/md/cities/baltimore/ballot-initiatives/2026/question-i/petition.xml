@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="City of Balt., Md., Initiative 2026 Question I" codify:doc="City of Baltimore, Md., Charter">
+  <num type="law">Question I</num>
+  <heading type="short">Charter Amendment Petition and Text</heading>
+  <heading type="long">Charter Amendment – Baltimore Baby Fund</heading>
+  <meta>
+    <stub/>
+    <effective>2026-12-03</effective>
+    <citations>
+      <citation type="initiative" url="./petition.pdf">Question I (Nov. 3, 2026)</citation>
+    </citations>
+    <history>
+      <adopted>2026-11-03</adopted>
+    </history>
+  </meta>
+  <codify:insert path="I" after="§20" history="none">
+    <section>
+      <prefix>§</prefix>
+      <num>21</num>
+      <heading>Baltimore Baby Fund.</heading>
+      <para>
+        <num>(a)</num>
+        <heading>Fund established.</heading>
+        <para>
+          <num>(1)</num>
+          <text>There is a continuing, nonlapsing Baltimore Baby Fund, to be used exclusively to enhance the economic stability of families with newborns in Baltimore City.</text>
+        </para>
+      </para>
+      <para>
+        <num>(b)</num>
+        <heading>Revenue Source.</heading>
+        <text>The Baltimore Baby Fund shall comprise:</text>
+        <para>
+          <num>(1)</num>
+          <text>A mandatory annual appropriation in the Ordinance of Estimates of an amount equal to at least $0.03 on every $100 of assessed or assessable value of all property in the City of Baltimore (except property exempt by law); and</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Grants and donations made to the Fund.</text>
+        </para>
+      </para>
+      <para>
+        <num>(c)</num>
+        <heading>Limitations on use.</heading>
+        <text>The Baltimore Baby Fund may not be used to substitute for or replace funding for newborn children provided in the Ordinance of Estimates for Fiscal Year 2027.</text>
+      </para>
+      <para>
+        <num>(d)</num>
+        <heading>Continuing Nature of the Fund.</heading>
+        <text>Notwithstanding any other provision of this Charter, unspent portions of the Baltimore Baby Fund:</text>
+        <para>
+          <num>(1)</num>
+          <text>Remain in the Fund, to be used exclusively for its specified purposes;</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Do not revert to the general revenues of the City; an</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Their appropriations do not lapse.</text>
+        </para>
+      </para>
+      <annotations>
+        <annotation type="History">Initiative “Question I”, ratified Nov. 3, 2026</annotation>
+      </annotations>
+    </section>
+  </codify:insert>
+</document>
