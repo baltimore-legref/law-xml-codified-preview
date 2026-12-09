@@ -1,0 +1,822 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="Editor Action 2026-12-09" codify:doc="Code of Baltimore Regulations Annotated">
+  <meta>
+    <stub/>
+    <effective>2026-12-09</effective>
+    <history>
+      <published>2026-12-09</published>
+    </history>
+  </meta>
+  <codify:replace path="14.02.01.02|B." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.02|B.">
+    <para>
+      <num>B.</num>
+      <text>Terms Defined.</text>
+      <para>
+        <num>(1)</num>
+        <text>Adaptive Dockless Vehicle.</text>
+        <para>
+          <num>(a)</num>
+          <text>"Adaptive dockless vehicle" means a dockless vehicle that is accessible to people with a physical disability.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>"Adaptive dockless vehicle" includes a motorized or non-motorized:</text>
+          <para>
+            <num>(i)</num>
+            <text>Recumbent bicycle;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Tricycle; and</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>Hand cycle.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Alternative Deployment Location.</text>
+        <para>
+          <num>(a)</num>
+          <text>"Alternative deployment location" means an area other than a public street.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>"Alternative deployment location" includes:</text>
+          <para>
+            <num>(i)</num>
+            <text>A park;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>A plaza;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>A parking lot;</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>Private property; or</text>
+          </para>
+          <para>
+            <num>(v)</num>
+            <text>A transit station.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Applicant.</text>
+        <para>
+          <num>(a)</num>
+          <text>"Applicant" means a person applying for an initial dockless vehicle permit.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>"Applicant" does not include a permit holder applying for the renewal of a dockless vehicle permit.</text>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>"Application Programming Interface endpoint (API)" means a protocol that enables a software application to:</text>
+        <para>
+          <num>(a)</num>
+          <text>Communicate with another platform; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Exchange data.</text>
+        </para>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>"Beta endpoint" means an API endpoint that has been officially released in a testing mode by its regulatory authority but not formally adopted.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>"Block face" means one side of a street between the intersection of two other streets, excluding an alleyway.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>"Community event" means an event held by:</text>
+        <para>
+          <num>(a)</num>
+          <text>A community organization as recognized by the City's Online Community Association Directory; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Another organization as deemed appropriate by the Director.</text>
+        </para>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>"Compliance score" means a calculation of a permit holder's compliance with the provisions of <cite path="14.02.01" doc="Editor Action 2026-12-09">this chapter</cite>.</text>
+      </para>
+      <para>
+        <num>(9)</num>
+        <text>"CPSC" means the U.S. Consumer Product Safety Commission.</text>
+      </para>
+      <para>
+        <num>(10)</num>
+        <text>"Department" means the Baltimore City Department of Transportation.</text>
+      </para>
+      <para>
+        <num>(11)</num>
+        <text>"Deployment" means the location where a dockless vehicle is placed by a permit holder when it is made available for rent.</text>
+      </para>
+      <para>
+        <num>(12)</num>
+        <text>"Deployment district" means a geographic area designated in the Department's MDS Policy API for tracking the distribution of dockless vehicles.</text>
+      </para>
+      <para>
+        <num>(13)</num>
+        <text>"Director" means the Director of the Department of Transportation.</text>
+      </para>
+      <para>
+        <num>(14)</num>
+        <text>"Dockless corral" means a geographic location designated by the Department where a dockless vehicle may be parked.</text>
+      </para>
+      <para>
+        <num>(15)</num>
+        <text>"Dockless vehicle" has the meaning stated in <cite doc="City of Baltimore, Md., Code" path="|31|§38-1|(b)">City Code Article 31, § 38-1(b)</cite>.</text>
+      </para>
+      <para>
+        <num>(16)</num>
+        <text>"E-bike" has the meaning stated in <cite doc="City of Baltimore, Md., Code" path="|31|§38-1|(d)">City Code Article 31, § 38-1(d)</cite>.</text>
+      </para>
+      <para>
+        <num>(17)</num>
+        <text>"E-scooter" has the meaning stated in <cite doc="City of Baltimore, Md., Code" path="|31|§38-1|(e)">City Code Article 31, § 38-1(e)</cite>.</text>
+      </para>
+      <para>
+        <num>(18)</num>
+        <text>"Equitable access" means a process of making dockless vehicles available to the public by removing barriers to use including:</text>
+        <para>
+          <num>(a)</num>
+          <text>Geography;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Income;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Banking status; or</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Inclusion in a federally protected class.</text>
+        </para>
+      </para>
+      <para>
+        <num>(19)</num>
+        <text>"Equity zone" means a geographic location where a dockless vehicle is deployed for equitable access as designated in the official document provided by the Department to a permit holder.</text>
+      </para>
+      <para>
+        <num>(20)</num>
+        <text>"Fleet" means the total number of dockless vehicles operated by a permit holder in Baltimore City, regardless of whether they are available for rent.</text>
+      </para>
+      <para>
+        <num>(21)</num>
+        <text>"Genetic information" means genetic markers related to a person's medical history, including the manifestation of a:</text>
+        <para>
+          <num>(a)</num>
+          <text>Disease; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Disorder.</text>
+        </para>
+      </para>
+      <para>
+        <num>(22)</num>
+        <text>"Geo-fencing" means a location-based service that uses GPS or cellular data to identify when a mobile device or dockless vehicle enters or exits a virtual geographic boundary.</text>
+      </para>
+      <para>
+        <num>(23)</num>
+        <text>"GitHub" means a code hosting platform.</text>
+      </para>
+      <para>
+        <num>(24)</num>
+        <text>"Low-income population" means a person whose family income is at or below 150 percent of the poverty line</text>
+      </para>
+      <para>
+        <num>(25)</num>
+        <text>"MDS" means Mobility Data Specification.</text>
+      </para>
+      <para>
+        <num>(26)</num>
+        <text>"MDS Policy API" means the Open Mobility Foundation standards and code available on GitHub for secure mobility data exchange.</text>
+      </para>
+      <para>
+        <num>(27)</num>
+        <text>"New permit holder" means a provider of dockless vehicles who has:</text>
+        <para>
+          <num>(a)</num>
+          <text>Not previously been issued a permit to operate on a public street by the Department; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Not held a permit in the previous year.</text>
+        </para>
+      </para>
+      <para>
+        <num>(28)</num>
+        <text>Non-deployment Request.</text>
+        <para>
+          <num>(a)</num>
+          <text>"Non-deployment request" means a request from a member of the public to prevent the deployment of a dockless vehicle in front of their property.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>"Non-deployment request" includes a vehicle deployed by a dockless vehicle permit holder.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>"Non-deployment request" does not include a vehicle parked by a user.</text>
+        </para>
+      </para>
+      <para>
+        <num>(29)</num>
+        <text>"OMF" means Open Mobility Foundation.</text>
+      </para>
+      <para>
+        <num>(30)</num>
+        <text>"Overconcentration" means the deployment of more than 25 percent of a permit holder's fleet in a single deployment district.</text>
+      </para>
+      <para>
+        <num>(31)</num>
+        <text>"Payment Card Industry Data Security Standards" means the set of guidelines designed to ensure companies that process credit card information maintain a secure environment.</text>
+      </para>
+      <para>
+        <num>(32)</num>
+        <text>"Parking corral" means an area designated by the Department where a dockless vehicle may be parked.</text>
+      </para>
+      <para>
+        <num>(33)</num>
+        <text>"Permit" means a dockless vehicle permit as provided in <cite doc="City of Baltimore, Md., Code" path="|31|§38-8">City Code Article 31, § 38-8</cite>.</text>
+      </para>
+      <para>
+        <num>(34)</num>
+        <text>"Permit agreement" means a document that is entered into between the City and a permit holder that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Stipulates required insurance coverage for a permit holder to operate in Baltimore City;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Stipulates that the permit holder is obligated to adhere to applicable laws and regulations to operate in Baltimore City; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Outlines procedures for the cessation of operations prior to the end of a permit.</text>
+        </para>
+      </para>
+      <para>
+        <num>(35)</num>
+        <text>"Permit holder" means a provider of dockless vehicles who has been issued a permit by the Department to operate on a public street.</text>
+      </para>
+      <para>
+        <num>(36)</num>
+        <text>"Permit year" means the period from July 1 to June 30 annually.</text>
+      </para>
+      <para>
+        <num>(37)</num>
+        <text>"Person" has the meaning stated in <cite doc="Md. Code" path="ggp|1-107">General Provisions Article § 1-107, </cite>City Code.</text>
+      </para>
+      <para>
+        <num>(38)</num>
+        <text>"Referral agency" means a government assistance program that provides services to individuals who qualify as low-income.</text>
+      </para>
+      <para>
+        <num>(39)</num>
+        <text>"Remote shut down notice" means a written communication from the Department sent via e-mail to a permit holder instructing the permit holder to shut down the entirety or a portion of their fleet in Baltimore City.</text>
+      </para>
+      <para>
+        <num>(40)</num>
+        <text>Seizure.</text>
+        <para>
+          <num>(a)</num>
+          <text>"Seizure" means the act of removing a dockless vehicle in violation of <cite path="14.02.01" doc="Editor Action 2026-12-09">this chapter</cite> from:</text>
+          <para>
+            <num>(i)</num>
+            <text>City property; or</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>An area inaccessible to a permit holder.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>"Seizure" includes the act of:</text>
+          <para>
+            <num>(i)</num>
+            <text>Towing;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Impoundment; and</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>Retrieval from a body of water.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(41)</num>
+        <text>"Speed governor" means a device that ensures the motor of a dockless vehicle is incapable of traveling at a speed in excess of a mandated speed limit on level ground.</text>
+      </para>
+      <para>
+        <num>(42)</num>
+        <text>"Street" has the meaning stated in <cite doc="Md. Code" path="ggp|1-109">General Provisions Article § 1-109, </cite>City Code.</text>
+      </para>
+      <para>
+        <num>(43)</num>
+        <text>"Third-party" means a person that is not the permit holder that may access data related to the operation of dockless vehicles.</text>
+      </para>
+      <para>
+        <num>(44)</num>
+        <text>"Third-party aggregator" means an organization that processes data from one or more sources for use by the City.</text>
+      </para>
+      <para>
+        <num>(45)</num>
+        <text>"Towing Division" means the Baltimore City Department of Transportation's Towing Division.</text>
+      </para>
+      <para>
+        <num>(46)</num>
+        <text>"Tree pit" means an area of the street where a tree is planted.</text>
+      </para>
+      <para>
+        <num>(47)</num>
+        <text>"Underserved population" means a group of people that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Has limited or no access to resources; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Is otherwise disenfranchised.</text>
+        </para>
+      </para>
+      <para>
+        <num>(48)</num>
+        <text>"Utilization rate" means the number of trips per vehicle per day that last longer than one minute.</text>
+      </para>
+      <para>
+        <num>(49)</num>
+        <text>"Vehicle model" means a vehicle of the certain type, but with different features or appearance.</text>
+      </para>
+      <para>
+        <num>(50)</num>
+        <text>"Vehicle type" means a vehicle that meets specifications in the City's vehicle code for that vehicle.</text>
+      </para>
+      <para>
+        <num>(51)</num>
+        <text>"Web Content Accessibility Guidelines (WCAG)" means guidelines published by the World Wide Web Consortium's Web Accessibility Initiative to make web content accessible.</text>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.08|D." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.08|D.">
+    <para>
+      <num>D.</num>
+      <text>Fleet proportion Requirements.</text>
+      <para>
+        <num>(1)</num>
+        <text>In General.</text>
+        <text>A permit holder shall ensure that between 20 percent and 35 percent of their average vehicles on the ground are e-bikes.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Compliance.</text>
+        <text>The Department shall:</text>
+        <para>
+          <num>(a)</num>
+          <text>Evaluate monthly compliance per Operator beginning March 1 through November 30 based on the average number of e-bikes on ground divided by average total vehicles on ground.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Notify a permit holder in violation of <cite path="14.02.01.08|D." doc="Editor Action 2026-12-09">§D of this regulation</cite> via a compliance score notification.</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Exemptions.</text>
+        <para>
+          <num>(a)</num>
+          <text>A permit holder may apply for an exemption to <cite path="14.02.01.08" doc="Editor Action 2026-12-09">this section</cite> in accordance with <cite path="14.02.01.08|I." doc="Editor Action 2026-12-09">§I of this regulation</cite>.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The Dockless Vehicle Program Manager may grant an exemption to <cite path="14.02.01.08" doc="Editor Action 2026-12-09">this section</cite> at their discretion.</text>
+        </para>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.08|E." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.08|E.">
+    <para>
+      <num>E.</num>
+      <text>Prohibitions.</text>
+      <para>
+        <num>(1)</num>
+        <text>A permit holder may not deploy a dockless vehicle:</text>
+        <para>
+          <num>(a)</num>
+          <text>Outside of a parking corral on a block face that contains an official parking corral designated by the Department, except as provided in <cite path="14.02.01.08" doc="Editor Action 2026-12-09">§E(2) of this regulation</cite>;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>In a quantity greater than ten per block face, except as allowed by the Department to accommodate a special event;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>On a block face which contains the front entrance to a K-8 school;</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>In a tree pit or otherwise landscaped area;</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>In front of a property with an approved non-deployment request in accordance with <cite path="14.02.01.08" doc="Editor Action 2026-12-09">§F of this regulation</cite>; or</text>
+        </para>
+        <para>
+          <num>(f)</num>
+          <text>In a location the Department has notified the permit holder that they may not deploy to, beginning 48 hours after the notification.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>If a parking corral is full, a permit holder may deploy a dockless vehicle on a block face outside of the parking corral.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Unless a permit holder receives approval from the Department, a permit holder may not designate a public street in Baltimore City as a:</text>
+        <para>
+          <num>(a)</num>
+          <text>No parking zone;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Reduced speed zone; or</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>No ride zone.</text>
+        </para>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.08|F." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.08|F.">
+    <para>
+      <num>F.</num>
+      <text>Non-Deployment Requests.</text>
+      <para>
+        <num>(1)</num>
+        <text>A property owner or manager may submit a non-deployment request in writing to the Department for an area adjacent to their property.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Department shall notify a permit holder:</text>
+        <para>
+          <num>(a)</num>
+          <text>Of an approved non-deployment request; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>That an approved non-deployment request will begin 48-hours after notification.</text>
+        </para>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.08|G." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.08|G.">
+    <para>
+      <num>G.</num>
+      <text>Severe Weather and Emergencies.</text>
+      <para>
+        <num>(1)</num>
+        <text>If 24-hour advanced notice is provided, the Department may:</text>
+        <para>
+          <num>(a)</num>
+          <text>Suspend the requirements of <cite path="14.02.01.08" doc="Editor Action 2026-12-09">this regulation</cite>; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Require the removal of:</text>
+          <para>
+            <num>(i)</num>
+            <text>An entire fleet; or</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>A portion of a fleet in a defined geographic location.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The Department may require a permit holder to remove a dockless vehicle from:</text>
+        <para>
+          <num>(a)</num>
+          <text>An evacuation route prior to an emergency snow event; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A low-lying area prior to an emergency flooding event.</text>
+        </para>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.08|H." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.08|H.">
+    <para>
+      <num>H.</num>
+      <text>Special Events.</text>
+      <text>The Department may suspend the requirements of <cite path="14.02.01.08" doc="Editor Action 2026-12-09">this regulation</cite> during a special event.</text>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.08|I." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.08|I.">
+    <para>
+      <num>I.</num>
+      <text>Temporary Exemptions from Deployment Regulations.</text>
+      <para>
+        <num>(1)</num>
+        <text>A permit holder may apply for a temporary exemption from the deployment requirements in <cite path="14.02.01" doc="Editor Action 2026-12-09">this chapter</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A permit holder shall include a plan for communicating operational changes to affected users and the public within the application for temporary exemption.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The Department shall review applications for temporary exemption:</text>
+        <para>
+          <num>(a)</num>
+          <text>Within 24 hours for an application based on an immediate safety concern; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Within five business days for other exemption requests.</text>
+        </para>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:insert path="14.02.01.08" after="I." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.08|J.">
+    <para>
+      <num>J.</num>
+      <text>Alternative Deployment Locations.</text>
+      <para>
+        <num>(1)</num>
+        <text>A permit holder shall obtain permission to deploy a dockless vehicle to an alternative deployment location from:</text>
+        <para>
+          <num>(a)</num>
+          <text>The Department;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A private property owner; or</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Another City agency.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A permit holder shall communicate the permission to deploy a dockless vehicle in an alternative deployment location via:</text>
+        <para>
+          <num>(a)</num>
+          <text>Signage approved by the entity granting permission; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A mobile or web application.</text>
+        </para>
+      </para>
+    </para>
+  </codify:insert>
+  <codify:replace path="14.02.01.10|D." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.10|D.">
+    <para>
+      <num>D.</num>
+      <text>Winter Weather Compliance Exemptions.</text>
+      <text>On days for which the Baltimore City Public School System implements a modified schedule due to inclement weather, the Department shall grant compliance exemptions for violations of:</text>
+      <para>
+        <num>(1)</num>
+        <text>Distribution;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Equity; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Five-day parking.</text>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.10|E." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.10|E.">
+    <para>
+      <num>E.</num>
+      <text>Remote Shut Down Notice Exemptions.</text>
+      <text>When the Department has issued a remote shutdown notice to a permit holder, the Department shall grant compliance exemptions for violations of:</text>
+      <para>
+        <num>(1)</num>
+        <text>Distribution;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Equity; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Five-day parking.</text>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:remove path="14.02.01.10|F." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.10"/>
+  <codify:replace path="14.02.01.11|B." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.11|B.">
+    <para>
+      <num>B.</num>
+      <text>Required Features – In General.</text>
+      <text>A permit holder shall ensure a dockless vehicle deployed on a public street:</text>
+      <para>
+        <num>(1)</num>
+        <text>Weighs no more than 100 pounds;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Is equipped with an operational structural feature that allows the vehicle to be stably parked upright without needing to lean on another object;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Is equipped with built-in front and back lights that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Illuminate while the dockless vehicle is in use; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Are visible from a distance of at least 500 feet under normal atmospheric</text>
+          <text>conditions at night;</text>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Is equipped with a bell or noise emitting device;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>Has tires with a diameter of at least nine inches;</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>Has tactile identification which:</text>
+        <para>
+          <num>(a)</num>
+          <text>Meets State requirements; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Is located on the stem near the handlebars if handlebars are present; and</text>
+        </para>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>Has legible decals listing:</text>
+        <para>
+          <num>(a)</num>
+          <text>The name of the permit holder displayed in a minimum of 16-point font;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The following contact information for a permit holder displayed in a minimum of 16-point font:</text>
+          <para>
+            <num>(i)</num>
+            <text>A toll-free telephone number;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>An e-mail address; and</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>A website address; and</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>Has a unique identification code that is:</text>
+        <para>
+          <num>(a)</num>
+          <text>Referenceable by the Operator;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Assigned to a specific vehicle; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Displayed prominently on the vehicle in:</text>
+          <para>
+            <num>(i)</num>
+            <text>A minimum of 48-point font; or</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>A font that is at least 1 inch in height.</text>
+          </para>
+        </para>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.15|D." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.15|D.">
+    <para>
+      <num>D.</num>
+      <text>Fleet Increases.</text>
+      <para>
+        <num>(1)</num>
+        <text>Each quarter, a permit holder may request a fleet increase of up to 250 vehicles in excess of the limits established in <cite path="14.02.01.15" doc="Editor Action 2026-12-09">§A of this Regulation</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>In reviewing a fleet increase request, the Department shall assess:</text>
+        <para>
+          <num>(a)</num>
+          <text>Performance during the period prior to the evaluation; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Projections for the subsequent quarter.</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The Department may:</text>
+        <para>
+          <num>(a)</num>
+          <text>Set an overall fleet cap;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Revoke a fleet increase; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Reduce an Operator's fleet cap by 250 vehicles if for a 3-month period between March and November an Operator does not:</text>
+          <para>
+            <num>(i)</num>
+            <text>Maintain a fleetwide utilization rate of at least 1.5; or</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Deploy at least 75 percent of their fleet cap as measured by average vehicles on the ground.</text>
+          </para>
+        </para>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.17|D." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.17|D.">
+    <para>
+      <num>D.</num>
+      <text>After the first 48 hours from the initial seizure date, the Department may charge a permit holder:</text>
+      <para>
+        <num>(1)</num>
+        <text>Three dollars per e-scooter per day; or</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Five dollars per bicycle or e-bicycle per day.</text>
+      </para>
+    </para>
+  </codify:replace>
+  <codify:replace path="14.02.01.23|A." history="false" codified:doc="Code of Baltimore Regulations Annotated" codified:path="14|02|01|.23|A.">
+    <para>
+      <num>A.</num>
+      <text>Security Bond.</text>
+      <para>
+        <num>(1)</num>
+        <text>A permit holder shall provide a security for performance in the amount of $40,000 to the Department.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A permit holder shall ensure the security is in the form of:</text>
+        <para>
+          <num>(a)</num>
+          <text>A performance bond;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A refundable bond; or</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Another security acceptable to the City.</text>
+        </para>
+      </para>
+    </para>
+  </codify:replace>
+</document>
