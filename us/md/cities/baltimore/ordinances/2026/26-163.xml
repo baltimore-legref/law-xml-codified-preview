@@ -72,6 +72,7 @@
     <codify:replace path="1|§40-14|(e)|(1)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(2)">
       <num>(2)</num>
     </codify:replace>
+    <codify:annotation path="1|§40-14" type="Editor's Notes" history="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14">Ordinance 26-163 (effective May 18, 2027) renumbered paragraphs (1) through (16) of subsection (e) of this section to be paragraphs (2) through (17). But Ordinance 26-152 (effective November 22, 2026) had already added a new paragraph (4) {“Article 10.  Baltimore Harbor”} and renumbered former paragraphs (4) through (16) to be (5) through (17). To give effect to both ordinances, this edition renumbers paragraphs (1) through (17) to be paragraphs (2) through (18).</codify:annotation>
   </section>
   <section>
     <prefix>Section</prefix>
@@ -84,7 +85,7 @@
           <table>
             <tbody>
               <tr>
-                <td>Subtitle 62.  Mental Health Resource Awareness Program</td>
+                <td>Subtitle 62.  Mental Health Resource Awareness Program {Behavioral Health Resource Awareness Program}</td>
                 <td/>
               </tr>
               <tr>
@@ -330,7 +331,7 @@
               </para>
               <para>
                 <num>(ii)</num>
-                <text>a civil citation under City Code <cite doc="City of Baltimore, Md., Code" path="|1|41">Article 1, Subtitle 41 {“Civil citations”}</cite>.</text>
+                <text>a civil citation under City Code <cite doc="City of Baltimore, Md., Code" path="|1|41">Article 1, Subtitle 41 {“Civil Citations”}</cite>.</text>
               </para>
             </para>
             <para>
