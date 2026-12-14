@@ -1,0 +1,475 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="City of Balt., Md., Ord. 26-163" codify:doc="City of Baltimore, Md., Code">
+  <num type="law">26-163</num>
+  <num type="bill">26-0225</num>
+  <heading type="short">Behavioral Health Resource Awareness Act</heading>
+  <heading type="long">An Ordinance Concerning Behavioral Health Resource Awareness Act</heading>
+  <meta>
+    <stub/>
+    <introduced>2026-09-14</introduced>
+    <effective>2027-05-18</effective>
+    <citations>
+      <citation type="ord" url="./enacted/26-163.pdf">Ord. 26-163</citation>
+    </citations>
+    <history>
+      <vote date="2026-09-14" reading="first"/>
+      <vote date="2026-10-19" reading="second"/>
+      <enacted>2026-11-19</enacted>
+      <committee>Favorable, with Amendments</committee>
+    </history>
+  </meta>
+  <section>
+    <prefix>Section</prefix>
+    <num>1</num>
+    <codify:replace path="1|§40-14|(e)|(17)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(18)">
+      <num>(18)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(16)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(17)">
+      <num>(17)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(15)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(16)">
+      <num>(16)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(14)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(15)">
+      <num>(15)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(13)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(14)">
+      <num>(14)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(12)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(13)">
+      <num>(13)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(11)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(12)">
+      <num>(12)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(10)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(11)">
+      <num>(11)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(9)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(10)">
+      <num>(10)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(8)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(9)">
+      <num>(9)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(7)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(8)">
+      <num>(8)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(6)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(7)">
+      <num>(7)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(5)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(6)">
+      <num>(6)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(4)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(5)">
+      <num>(5)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(3)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(4)">
+      <num>(4)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(2)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(3)">
+      <num>(3)</num>
+    </codify:replace>
+    <codify:replace path="1|§40-14|(e)|(1)|num" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(2)">
+      <num>(2)</num>
+    </codify:replace>
+  </section>
+  <section>
+    <prefix>Section</prefix>
+    <num>2</num>
+    <codify:insert path="1|§40-14|(e)" before="(2)" codified:doc="City of Baltimore, Md., Code" codified:path="1|§40-14|(e)|(1)">
+      <para>
+        <num>(1)</num>
+        <heading><cite doc="City of Baltimore, Md., Code" path="|1">Article 1</cite>.  Mayor, City Council, and Municipal Agencies</heading>
+        <text>
+          <table>
+            <tbody>
+              <tr>
+                <td>Subtitle 62.  Mental Health Resource Awareness Program</td>
+                <td/>
+              </tr>
+              <tr>
+                <td class="text-indent-1">§ 62-3.  Posting requirements</td>
+                <td/>
+              </tr>
+              <tr>
+                <td class="text-indent-2">2nd or subsequent offense</td>
+                <td>$500</td>
+              </tr>
+            </tbody>
+          </table>
+        </text>
+      </para>
+    </codify:insert>
+    <codify:replace path="1|§41-14|(1)" codified:doc="City of Baltimore, Md., Code" codified:path="1|§41-14|(1)">
+      <para>
+        <num>(1)</num>
+        <heading><cite doc="City of Baltimore, Md., Code" path="|1">Article 1</cite>.  Mayor, City Council, and Municipal Agencies</heading>
+        <text>
+          <table>
+            <tbody>
+              <tr>
+                <td>§ 38-13.  Counterfeit and fraudulent Baltimore City ID Cards</td>
+                <td>$100</td>
+              </tr>
+              <tr>
+                <td colspan="2">§ 42-30.  Licensing violations - Penalties</td>
+              </tr>
+              <tr>
+                <td class="text-indent-1">Operating without a valid business license</td>
+                <td>$1,000</td>
+              </tr>
+              <tr>
+                <td class="text-indent-1">Operating with improper business licensure</td>
+                <td>$1,000</td>
+              </tr>
+              <tr>
+                <td class="text-indent-1">Operating in violation of the terms of a business license</td>
+                <td>$1,000</td>
+              </tr>
+              <tr>
+                <td colspan="2">§ 62-3.  Posting requirements</td>
+              </tr>
+              <tr>
+                <td class="text-indent-1">Failing to post required information</td>
+                <td/>
+              </tr>
+              <tr>
+                <td class="text-indent-1">2nd or subsequent offense</td>
+                <td>$500</td>
+              </tr>
+            </tbody>
+          </table>
+        </text>
+      </para>
+    </codify:replace>
+    <codify:insert path="1" after="61" codified:doc="City of Baltimore, Md., Code" codified:path="1|§62-1|annos">
+      <container>
+        <prefix>Subtitle</prefix>
+        <num>62</num>
+        <heading>Behavioral Health Resource Awareness Program</heading>
+        <section>
+          <prefix>§</prefix>
+          <num>62-1</num>
+          <heading>Definitions.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>In general.</heading>
+            <text>In this subtitle, the following terms have the meanings indicated.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Agency.</heading>
+            <text>“Agency” has the meaning stated in <cite doc="City of Baltimore, Md., Code" path="|8|§2-2">§ 2-2 {“Agency”} of City Code Article 8</cite>.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <heading>Gaming establishment.</heading>
+            <para>
+              <num>(1)</num>
+              <heading>In general.</heading>
+              <text>“Gaming establishment” means any establishment where video lottery terminals or table game equipment has been installed for use or play.</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <heading>Exclusions.</heading>
+              <text>“Gaming establishment” does not include:</text>
+              <para>
+                <num>(i)</num>
+                <text>an event allowed under Title 13, Subtitle 5 {“Gaming – Local Provisions: Baltimore City”} of the State Criminal Law Article; or</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>a Maryland Lottery retailer.</text>
+              </para>
+            </para>
+          </para>
+          <para>
+            <num>(d)</num>
+            <heading>Liquor store.</heading>
+            <text>“Liquor store” has the meaning stated in City Code <cite doc="City of Baltimore, Md., Code" path="|19|§32-1|(c)">Article 19, § 32-1(c) {“Definitions: Liquor store”}</cite>.</text>
+          </para>
+          <para>
+            <num>(e)</num>
+            <heading>Local behavioral health authority.</heading>
+            <text>“Local behavioral health authority” has the meaning stated in § 7.5-101 {“Definitions”} of the State Health – General Article.</text>
+          </para>
+          <para>
+            <num>(f)</num>
+            <heading>Office.</heading>
+            <text>“Office” means the Mayor’s Office of Overdose Response or its successor.</text>
+          </para>
+          <para>
+            <num>(g)</num>
+            <heading>Program.</heading>
+            <text>“Program” means the Behavioral Health Resource Awareness Program established under this subtitle.</text>
+          </para>
+          <para>
+            <num>(h)</num>
+            <heading>Table game equipment.</heading>
+            <text>“Table game equipment” has the meaning stated in COMAR 36.03.01.02.</text>
+          </para>
+          <para>
+            <num>(i)</num>
+            <heading>Tobacco retailer.</heading>
+            <text>“Tobacco retailer” means a business licensed to sell tobacco products of any kind directly to a consumer under the State Business Regulation Article.</text>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>62-2</num>
+          <heading>Program established.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>In general.</heading>
+            <text>There is a Behavioral Health Resource Awareness Program administered by the Mayor’s Office of Overdose Response or its successor.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Purpose.</heading>
+            <text>The purpose of the Program is to raise community awareness of existing behavioral health resources.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <heading>Partnership with external organizations.</heading>
+            <text>The Office may enter into agreements with organizations outside of City government to carry out the requirements of this subtitle.</text>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>62-3</num>
+          <heading>Posting requirements.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>Applicability.</heading>
+            <para>
+              <num>(1)</num>
+              <text>The requirements of this section apply only to:</text>
+              <para>
+                <num>(i)</num>
+                <text>liquor stores;</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>tobacco retailers;</text>
+              </para>
+              <para>
+                <num>(iii)</num>
+                <text>gaming establishments; and</text>
+              </para>
+              <para>
+                <num>(iv)</num>
+                <text>City-owned or operated buildings.</text>
+              </para>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>This section does not apply to:</text>
+              <para>
+                <num>(i)</num>
+                <text>any City-owned or operated building that is vacant or not in regular use; or</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>any City-owned building that is occupied by the Baltimore City School System.</text>
+              </para>
+            </para>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Contents and specifications.</heading>
+            <para>
+              <num>(1)</num>
+              <text>The owner of an establishment specified in <cite doc="City of Baltimore, Md., Code" path="|1|§62-3|(a)">subsection (a) of this section</cite> shall post a notice advertising the 988 Suicide and Crisis Lifeline in a form approved by the Office in consultation with the local behavioral health authority and the Baltimore City Behavioral Health Collaborative.</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>The notice shall:</text>
+              <para>
+                <num>(i)</num>
+                <text>be at least 8.5 by 11 inches in size; and</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>contain the text required under <cite doc="City of Baltimore, Md., Code" path="|1|§62-3|(b)|(1)">paragraph (1) of this subsection</cite> in English and Spanish.</text>
+              </para>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>The Office shall make a printable version of the notice available on their website.</text>
+            </para>
+          </para>
+          <para>
+            <num>(c)</num>
+            <heading>Sign location.</heading>
+            <text>An establishment required to post a notice under this section shall post the notice in a conspicuous place that is in clear view of the public.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <heading>Enforcement.</heading>
+            <para>
+              <num>(1)</num>
+              <heading>1st offense.</heading>
+              <para>
+                <num>(i)</num>
+                <heading>In general.</heading>
+                <text>Upon a first offense by an establishment required to post a notice under this section, this subtitle may be enforced by requiring the owner or operator of the establishment to complete a training on the services provided by the 988 Helpline.</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <heading>Design of seminar.</heading>
+                <text>The training seminar required by <cite doc="City of Baltimore, Md., Code" path="|1|§62-3|(d)|(1)|(i)">subparagraph (i) of this paragraph</cite> shall be developed by the Office in consultation with the local behavioral health authority and the Baltimore City Behavioral Health Collaborative.</text>
+              </para>
+            </para>
+            <para>
+              <num>(2)</num>
+              <heading>2nd or subsequent offense.</heading>
+              <text>Upon a 2nd or subsequent offense, in addition to any other civil or criminal remedy or enforcement procedure, this subtitle may be enforced by issuance of:</text>
+              <para>
+                <num>(i)</num>
+                <text>an environmental citation under City Code <cite doc="City of Baltimore, Md., Code" path="|1|40">Article 1, Subtitle 40 {“Environmental Control Board”}</cite>; or</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>a civil citation under City Code <cite doc="City of Baltimore, Md., Code" path="|1|41">Article 1, Subtitle 41 {“Civil citations”}</cite>.</text>
+              </para>
+            </para>
+            <para>
+              <num>(3)</num>
+              <heading>Process not exclusive.</heading>
+              <text>The issuance of a citation to enforce this subtitle does not preclude pursuing any other civil or criminal remedy or enforcement action authorized by law.</text>
+            </para>
+            <para>
+              <num>(4)</num>
+              <heading>Enforcement.</heading>
+              <text>Enforcement of this section shall be conducted by the Baltimore Police Department.</text>
+            </para>
+            <para>
+              <num>(5)</num>
+              <heading>Notice of violation.</heading>
+              <text>If the Police Department finds an establishment to be in violation of the subtitle, the Police Department shall provide to the owner or operator of the establishment a written notice of the violation, which shall contain:</text>
+              <para>
+                <num>(i)</num>
+                <text>an explanation of the violation that has occurred;</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>the specific corrective action required for the owner to come into compliance with this section;</text>
+              </para>
+              <para>
+                <num>(iii)</num>
+                <text>the penalty or enforcement that may be imposed if the violation is not corrected; and</text>
+              </para>
+              <para>
+                <num>(iv)</num>
+                <text>the deadline for the owner or operator to correct the violation.</text>
+              </para>
+            </para>
+            <para>
+              <num>(6)</num>
+              <heading>Opportunity to remedy.</heading>
+              <text>If the owner or operator of an establishment in violation of this subtitle does not correct the violation within 30 days of the date the notice of violation was issued, the Police Department may impose any appropriate civil or criminal remedy or enforcement procedure authorized by the City Code.</text>
+            </para>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>62-4</num>
+          <heading>Distribution by agencies.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>Applicability.</heading>
+            <text>The requirements of this section apply to an employee who, in the normal course of business, regularly interacts with members of the public, and is employed by 1 of the following agencies:</text>
+            <para>
+              <num>(1)</num>
+              <text>the Baltimore Police Department;</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>the Baltimore Fire Department;</text>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>the Mayor’s Office of Neighborhood Safety and Engagement or its successor; and</text>
+            </para>
+            <para>
+              <num>(4)</num>
+              <text>the Mayor’s Office of Homeless Services.</text>
+            </para>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Distribution of information.</heading>
+            <para>
+              <num>(1)</num>
+              <text>When, during the course of performing their duties, an employee described under <cite doc="City of Baltimore, Md., Code" path="|1|§62-4|(a)">subsection (a) of this section</cite> encounters an individual that the employee believes, based upon the employee’s training and professional experience, may benefit from behavioral health resources, the employee may distribute to the individual information regarding the 988 Helpline.</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>An agency may use print or digital informational materials provided on the 988 Helpline website to satisfy the requirements of this section.</text>
+            </para>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>62-5</num>
+          <heading>Training requirements.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>Applicability.</heading>
+            <text>The requirements of this section apply to the following agencies:</text>
+            <para>
+              <num>(1)</num>
+              <text>the Baltimore Police Department;</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>the Baltimore Fire Department;</text>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>the Mayor’s Office of Neighborhood Safety and Engagement or its successor; and</text>
+            </para>
+            <para>
+              <num>(4)</num>
+              <text>the Mayor’s Office of Homeless Services.</text>
+            </para>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Office to develop.</heading>
+            <para>
+              <num>(1)</num>
+              <text>The Office, in partnership with the local behavioral health authority and the Baltimore City Behavioral Health Collaborative, shall develop and make available to the agencies specified under <cite doc="City of Baltimore, Md., Code" path="|1|§62-5|(a)">subsection (a) of this section</cite> a training:</text>
+              <para>
+                <num>(i)</num>
+                <text>that includes how to recognize an encounter where an individual may benefit from access to behavioral health resources;</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>that identifies existing behavioral health resources that are available to the public; and</text>
+              </para>
+              <para>
+                <num>(iii)</num>
+                <text>that provides strategies for discussing available resources with an individual.</text>
+              </para>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>The agencies named in <cite doc="City of Baltimore, Md., Code" path="|1|§62-5|(a)">subsection (a) of this section</cite> shall make the training developed pursuant to this subsection available to all employees who, in the normal course of business, regularly interact with members of the public.</text>
+            </para>
+          </para>
+          <para>
+            <num>(c)</num>
+            <heading>Training required.</heading>
+            <text>The agencies named in <cite doc="City of Baltimore, Md., Code" path="|1|§62-5|(a)">subsection (a) of this section</cite> shall require all employees who, in the normal course of business, regularly interact with members of the public to complete the training created under this section.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <heading>Equivalent training allowed.</heading>
+            <text>An agency may waive the training requirement under <cite doc="City of Baltimore, Md., Code" path="|1|§62-5|(c)">subsection (c) of this section</cite> if an employee has taken a professional training that is equivalent to the training required under this subsection.</text>
+          </para>
+        </section>
+      </container>
+    </codify:insert>
+  </section>
+</document>

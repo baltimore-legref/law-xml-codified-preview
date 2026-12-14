@@ -16,10 +16,10 @@
     <history-start>2024-03-13</history-start>
     <build xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
       <repositories>
-        <repository name="baltimore-legref/law-xml" commit="3f156ec0cb1fee39f0ba2d09caf612575601c328"/>
+        <repository name="baltimore-legref/law-xml" commit="35792c9e0a712363b27a84e5636e5e66226db017"/>
       </repositories>
       <platform version="2.24.3" reproducible="false"/>
-      <build-date>2026-12-11</build-date>
+      <build-date>2026-12-14</build-date>
       <codified-date>2029-01-01</codified-date>
     </build>
   </meta>

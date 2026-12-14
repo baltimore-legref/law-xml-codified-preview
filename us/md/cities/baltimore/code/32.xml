@@ -4015,16 +4015,45 @@
           <para>
             <num>(2)</num>
             <heading>Inclusions.</heading>
-            <text>“Retail goods establishment”, as applied to a delicatessen, bakery, grocery, or similar establishment that sells ready-to-eat food products, includes incidental seating areas for consumption of food on the premises.</text>
+            <text>“Retail goods establishment”, as applied to a delicatessen, bakery, or similar establishment that sells ready-to-eat food products, includes incidental seating areas for consumption of food on the premises.</text>
           </para>
           <para>
             <num>(3)</num>
             <heading>Exclusions.</heading>
-            <text>“Retail goods establishment” does not include any heavy sales, rental, or service establishment.</text>
+            <text>“Retail goods establishment” does not include any use classified as:</text>
+            <para>
+              <num>(i)</num>
+              <text>heavy sales, rental, or service establishment; or</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Retail: Grocery Store.</text>
+            </para>
           </para>
         </para>
         <para>
           <num>(v)</num>
+          <heading>Retail: Grocery Store.</heading>
+          <text>“Retail: Grocery Store” means a retail store that:</text>
+          <para>
+            <num>(1)</num>
+            <text>offers produce, meat, seafood, dairy, and packaged and canned goods;</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>derives more than 50% of its total sales from food sales;</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>dedicates more than 50% of its total floor space to food; and</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>has a floor area size of 5,000 square feet or greater.</text>
+          </para>
+        </para>
+        <para>
+          <num>(w)</num>
           <heading>Retail: Small Box Establisment.</heading>
           <para>
             <num>(1)</num>
@@ -4066,7 +4095,7 @@
           </para>
         </para>
         <para>
-          <num>(w)</num>
+          <num>(x)</num>
           <heading>Right-of-way.</heading>
           <para>
             <num>(1)</num>
@@ -4080,7 +4109,7 @@
           </para>
         </para>
         <para>
-          <num>(x)</num>
+          <num>(y)</num>
           <heading>Roof deck.</heading>
           <text>“Roof deck” means a roofless outdoor platform that is constructed on the roof of a structure and connected to the roof by structural supports.</text>
         </para>
@@ -4090,6 +4119,11 @@
           <annotation app="2024-01-03" doc="City of Balt., Md., Ord. 23-280" eff="2024-01-03" path="§1" target-path="|32|§1-312|(o)" type="History"/>
           <annotation app="2026-01-02" doc="City of Balt., Md., Ord. 25-065" eff="2026-01-02" path="§2" target-path="32|§1-312" type="History"/>
           <annotation app="2026-07-16" doc="City of Balt., Md., Ord. 26-128" eff="2026-07-16" path="§1" target-path="32|§1-312" type="History"/>
+          <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|§1-312|(u)" type="History"/>
+          <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|§1-312" type="History"/>
+          <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§1" target-path="32|§1-312|(v)" type="History"/>
+          <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§1" target-path="32|§1-312|(w)" type="History"/>
+          <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§1" target-path="32|§1-312|(x)" type="History"/>
         </annotations>
       </section>
       <section>
@@ -27200,6 +27234,7 @@
         <annotation app="2025-05-31" doc="City of Balt., Md., Ord. 25-015" eff="2025-05-31" path="§1" target-path="32|zoning-tables|10-301" type="History"/>
         <annotation app="2026-01-02" doc="City of Balt., Md., Ord. 25-065" eff="2026-01-02" path="§2" target-path="32|attachments|10-301" type="History"/>
         <annotation app="2026-07-16" doc="City of Balt., Md., Ord. 26-116" eff="2026-07-16" path="§1" target-path="32|attachments|10-301" type="History"/>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|10-301" type="History"/>
       </annotations>
       <text>
         <table high-density="true">
@@ -28093,6 +28128,17 @@
               <td data-text-align="center">Per § 14-336</td>
             </tr>
             <tr>
+              <td>Retail: Grocery Store</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td/>
+            </tr>
+            <tr>
               <td>Smoke Shop</td>
               <td data-text-align="center">CB</td>
               <td data-text-align="center">CB</td>
@@ -28376,6 +28422,7 @@
         <annotation doc="City of Balt., Md., Ord. 18-171" type="History">Ord. 18-171</annotation>
         <annotation doc="City of Balt., Md., Ord. 22-181" type="History">Ord. 22-181</annotation>
         <annotation app="2025-05-31" doc="City of Balt., Md., Ord. 25-015" eff="2025-05-31" path="§1" target-path="32|zoning-tables|10-401" type="History"/>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|10-401" type="History"/>
       </annotations>
       <text>
         <table>
@@ -28447,7 +28494,7 @@
               <td data-text-align="center">None</td>
             </tr>
             <tr>
-              <td>Retail Goods Establishment (Food Store)</td>
+              <td>Retail: Grocery Store</td>
               <td data-text-align="center">10,000 sq. ft.</td>
               <td data-text-align="center">15,000 sq. ft.</td>
               <td data-text-align="center">20,000 sq. ft.</td>
@@ -28725,6 +28772,7 @@
         <annotation app="2024-01-03" doc="City of Balt., Md., Ord. 23-280" eff="2024-01-03" path="§1" target-path="32|zoning-tables|11-301" type="History"/>
         <annotation app="2025-05-31" doc="City of Balt., Md., Ord. 25-015" eff="2025-05-31" path="§1" target-path="32|zoning-tables|11-301" type="History"/>
         <annotation app="2026-07-16" doc="City of Balt., Md., Ord. 26-116" eff="2026-07-16" path="§1" target-path="32|attachments|11-301" type="History"/>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|11-301" type="History"/>
       </annotations>
       <text>
         <table high-density="true">
@@ -29354,6 +29402,17 @@
               <td data-text-align="center">Per § 14-336</td>
             </tr>
             <tr>
+              <td>Retail: Grocery Store</td>
+              <td data-text-align="center">CB</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P <sup><strong>2</strong></sup></td>
+              <td data-text-align="center">CB</td>
+              <td/>
+              <td/>
+              <td/>
+            </tr>
+            <tr>
               <td>Tavern</td>
               <td/>
               <td data-text-align="center">P</td>
@@ -29980,6 +30039,7 @@
         <annotation doc="City of Balt., Md., Ord. 22-181" type="History">Ord. 22-181</annotation>
         <annotation app="2025-05-31" doc="City of Balt., Md., Ord. 25-015" eff="2025-05-31" path="§1" target-path="32|zoning-tables|12-301" type="History"/>
         <annotation app="2026-07-16" doc="City of Balt., Md., Ord. 26-116" eff="2026-07-16" path="§1" target-path="32|attachments|12-301" type="History"/>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|12-301" type="History"/>
       </annotations>
       <text>
         <table>
@@ -30154,6 +30214,11 @@
               <td data-text-align="center">Per § 14-328</td>
             </tr>
             <tr>
+              <td>Retail: Grocery Store</td>
+              <td data-text-align="center">CB, P<sup><strong>1</strong></sup></td>
+              <td data-text-align="center"/>
+            </tr>
+            <tr>
               <th colspan="3">Other</th>
             </tr>
             <tr>
@@ -30295,6 +30360,7 @@
         <annotation app="2024-01-03" doc="City of Balt., Md., Ord. 23-280" eff="2024-01-03" path="§1" target-path="32|zoning-tables|12-402" type="History"/>
         <annotation app="2025-05-31" doc="City of Balt., Md., Ord. 25-015" eff="2025-05-31" path="§1" target-path="32|zoning-tables|12-402" type="History"/>
         <annotation app="2026-07-16" doc="City of Balt., Md., Ord. 26-116" eff="2026-07-16" path="§1" target-path="32|attachments|12-402" type="History"/>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|12-402" type="History"/>
       </annotations>
       <text>
         <table>
@@ -30631,6 +30697,14 @@
               <td data-text-align="center">Per § 14-336</td>
             </tr>
             <tr>
+              <td>Retail: Grocery Store</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td/>
+            </tr>
+            <tr>
               <td>Tavern</td>
               <td data-text-align="center">CB</td>
               <td data-text-align="center">P</td>
@@ -30830,6 +30904,7 @@
         <annotation doc="City of Balt., Md., Ord. 23-262" type="History">Ord. 23-262</annotation>
         <annotation app="2024-01-03" doc="City of Balt., Md., Ord. 23-280" eff="2024-01-03" path="§1" target-path="32|zoning-tables|12-501" type="History"/>
         <annotation app="2026-07-16" doc="City of Balt., Md., Ord. 26-116" eff="2026-07-16" path="§1" target-path="32|attachments|12-501" type="History"/>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|12-501" type="History"/>
       </annotations>
       <text>
         <table>
@@ -31019,6 +31094,12 @@
               <td/>
             </tr>
             <tr>
+              <td>Retail: Grocery Store</td>
+              <td/>
+              <td data-text-align="center">P</td>
+              <td/>
+            </tr>
+            <tr>
               <td>Stadium (Ancillary to Educational Facility)</td>
               <td/>
               <td data-text-align="center">CB</td>
@@ -31177,6 +31258,7 @@
         <annotation doc="City of Balt., Md., Ord. 22-181" type="History">Ord. 22-181</annotation>
         <annotation app="2024-01-03" doc="City of Balt., Md., Ord. 23-280" eff="2024-01-03" path="§1" target-path="32|zoning-tables|12-601" type="History"/>
         <annotation app="2026-07-16" doc="City of Balt., Md., Ord. 26-116" eff="2026-07-16" path="§1" target-path="32|attachments|12-601" type="History"/>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|12-601" type="History"/>
       </annotations>
       <text>
         <table>
@@ -31312,6 +31394,11 @@
                 <p>Retail Goods Establishment (No Alcoholic</p>
                 <p>Beverages Sales)</p>
               </td>
+              <td data-text-align="center">P</td>
+              <td/>
+            </tr>
+            <tr>
+              <td>Retail: Grocery Store</td>
               <td data-text-align="center">P</td>
               <td/>
             </tr>
@@ -31768,6 +31855,7 @@
         <annotation doc="City of Balt., Md., Ord. 22-181" type="History">Ord. 22-181</annotation>
         <annotation app="2024-01-03" doc="City of Balt., Md., Ord. 23-280" eff="2024-01-03" path="§1" target-path="32|zoning-tables|12-1302" type="History"/>
         <annotation app="2026-07-16" doc="City of Balt., Md., Ord. 26-116" eff="2026-07-16" path="§1" target-path="32|attachments|12-1302" type="History"/>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|12-1302" type="History"/>
       </annotations>
       <text>
         <table>
@@ -32406,6 +32494,14 @@
               <td data-text-align="center">P</td>
               <td data-text-align="center">P</td>
               <td data-text-align="center">Per § 14-336</td>
+            </tr>
+            <tr>
+              <td>Retail: Grocery Store</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td data-text-align="center">P</td>
+              <td/>
             </tr>
             <tr>
               <td>Stadium</td>
@@ -34277,6 +34373,12 @@
       <prefix>Table</prefix>
       <num>16-705</num>
       <heading>Required Bicycle Spaces</heading>
+      <annotations>
+        <annotation doc="City of Balt., Md., Ord. 16-581" type="History">Ord. 16-581</annotation>
+        <annotation doc="City of Balt., Md., Ord. 17-015" type="History">Ord. 17-015</annotation>
+        <annotation doc="City of Balt., Md., Ord. 22-181" type="History">Ord. 22-181</annotation>
+        <annotation app="2026-12-19" doc="City of Balt., Md., Ord. 26-161" eff="2026-12-19" path="§2" target-path="32|attachments|16-705" type="History"/>
+      </annotations>
       <text>
         <em>
           <u>Caution</u>
@@ -34473,6 +34575,11 @@
               <td data-text-align="center">1 per 5,000 sq. ft. of GFA</td>
             </tr>
             <tr>
+              <td>Retail: Grocery Store</td>
+              <td data-text-align="center">1 per 10,000 sq. ft. of GFA</td>
+              <td data-text-align="center">1 per 5,000 sq. ft. of GFA</td>
+            </tr>
+            <tr>
               <td>Stadium</td>
               <td data-text-align="center">1 per 200 seats</td>
               <td data-text-align="center">1 per 100 seats</td>
@@ -34485,11 +34592,6 @@
           </tbody>
         </table>
       </text>
-      <annotations>
-        <annotation doc="City of Balt., Md., Ord. 16-581" type="History">Ord. 16-581</annotation>
-        <annotation doc="City of Balt., Md., Ord. 17-015" type="History">Ord. 17-015</annotation>
-        <annotation doc="City of Balt., Md., Ord. 22-181" type="History">Ord. 22-181</annotation>
-      </annotations>
     </attachment>
     <attachment>
       <prefix>Table</prefix>

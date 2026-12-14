@@ -1,0 +1,517 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="City of Balt., Md., Ord. 26-157" codify:doc="City of Baltimore, Md., Code">
+  <num type="law">26-157</num>
+  <num type="bill">26-0194</num>
+  <heading type="short">Municipal Identification Cards – Applications and Personal Information</heading>
+  <heading type="long">An Ordinance Concerning Municipal Identification Cards – Applications and Personal Information</heading>
+  <meta>
+    <stub/>
+    <introduced>2026-05-11</introduced>
+    <effective>2026-12-19</effective>
+    <citations>
+      <citation type="ord" url="./enacted/26-157.pdf">Ord. 26-157</citation>
+    </citations>
+    <history>
+      <vote date="2026-05-11" reading="first"/>
+      <vote date="2026-09-28" reading="second"/>
+      <enacted>2026-11-19</enacted>
+      <committee>Favorable, with Amendments</committee>
+    </history>
+  </meta>
+  <section>
+    <prefix>Section</prefix>
+    <num>1</num>
+    <codify:replace path="1|§38-1" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-1">
+      <section>
+        <prefix>§</prefix>
+        <num>38-1</num>
+        <heading>Definitions.</heading>
+        <para>
+          <num>(a)</num>
+          <text>“<em>Baltimore City ID Card”; “Municipal identity card”</em>.</text>
+          <text>“Baltimore City ID Card” or “municipal identity card” means an identification card issued by the City of Baltimore under this subtitle.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>BCIT.</heading>
+          <text>“BCIT” means the Baltimore City Office of Information and Technology or its successor.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Primary identity document.</heading>
+          <text>“Primary identity document” means a document issued by a federal, state, local, tribal, territorial, or foreign government that:</text>
+          <para>
+            <num>(1)</num>
+            <text>establishes an individual’s identity;</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>contains a photograph of the individual;</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>contains the individual’s date of birth; and</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>is either current or expired less than 5 years before the date it was submitted to BCIT.</text>
+          </para>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Secondary identity document.</heading>
+          <para>
+            <num>(1)</num>
+            <heading>In general.</heading>
+            <text>“Secondary identity document” means an official record:</text>
+            <para>
+              <num>(i)</num>
+              <text>that verifies an individual’s identity following a formal validation process; and</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>was issued by:</text>
+              <para>
+                <num>(A)</num>
+                <text>a government agency;</text>
+              </para>
+              <para>
+                <num>(B)</num>
+                <text>a court;</text>
+              </para>
+              <para>
+                <num>(C)</num>
+                <text>an educational institution;</text>
+              </para>
+              <para>
+                <num>(D)</num>
+                <text>an employer;</text>
+              </para>
+              <para>
+                <num>(E)</num>
+                <text>a correctional institution</text>
+              </para>
+              <para>
+                <num>(F)</num>
+                <text>healthcare provider; or</text>
+              </para>
+              <para>
+                <num>(G)</num>
+                <text>another organization, as approved by BCIT.</text>
+              </para>
+            </para>
+          </para>
+          <para>
+            <num>(2)</num>
+            <heading>Inclusions.</heading>
+            <text>“Secondary identity document” includes:</text>
+            <para>
+              <num>(i)</num>
+              <text>a primary identity document that is expired longer than 5 years but less than 10 years; and</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>an unaltered document that records a historical event, legal status, or relationship, including:</text>
+              <para>
+                <num>(A)</num>
+                <text>a birth certificate;</text>
+              </para>
+              <para>
+                <num>(B)</num>
+                <text>a marriage certificate;</text>
+              </para>
+              <para>
+                <num>(C)</num>
+                <text>an adoption record;</text>
+              </para>
+              <para>
+                <num>(D)</num>
+                <text>a court order, including a judgment of absolute divorce; and</text>
+              </para>
+              <para>
+                <num>(E)</num>
+                <text>a military discharge record.</text>
+              </para>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(e)</num>
+          <heading>Supporting identity document.</heading>
+          <text>“Supporting identity document” means a document that contains identifying information but is not primarily issued following a formal verification process and was issued by:</text>
+          <para>
+            <num>(i)</num>
+            <text>a school;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>an employer;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>a financial institution;</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>a labor organization;</text>
+          </para>
+          <para>
+            <num>(v)</num>
+            <text>a community organization;</text>
+          </para>
+          <para>
+            <num>(vi)</num>
+            <text>a religious institution;</text>
+          </para>
+          <para>
+            <num>(vii)</num>
+            <text>a health care provider;</text>
+          </para>
+          <para>
+            <num>(viii)</num>
+            <text>a utility provider; or</text>
+          </para>
+          <para>
+            <num>(ix)</num>
+            <text>an organization that qualifies for tax exempt status under 26 U.S.C. 501(c).</text>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-2" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-2">
+      <section>
+        <prefix>§</prefix>
+        <num>38-2</num>
+        <heading>Findings; Legislative intent.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Findings of fact.</heading>
+          <para>
+            <num>(1)</num>
+            <text>In adopting this subtitle, the Mayor and City Council make the findings contained in this subsection.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>Many residents of Baltimore City are unable to obtain a government-issued identification essential to full participation in Baltimore’s diverse society.  This barrier leaves thousands of individuals – including immigrants, individuals experiencing homelessness, transgender people, older adults, young people, and formerly incarcerated people – without access to critical services, benefits, and cultural, educational, and civic opportunities.</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>Baltimore City offers an array of cultural, educational, and civic opportunities meant to be accessible to all members of our community.</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>Transgender and gender non-conforming individuals may have particular challenges in obtaining identification cards that reflect their gender identity, due to stigma and burdensome administrative policies for changing gender on other identification documents.  This increases the likelihood they will experience discrimination in seeking employment or housing or otherwise participating in cultural or civic life.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Legislative intent.</heading>
+          <text>It is the intent of the Mayor and City Council in adopting this subtitle to:</text>
+          <para>
+            <num>(1)</num>
+            <text>build Baltimore’s standing as a welcoming and inclusive center for all residents, without regard to a person’s race, national origin, religion, sex, sexual orientation, gender identity, disability, or immigration, housing, or financial status;</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>provide a municipal identity card that will affirm the gender identity and resident status of all Baltimore City residents by allowing applicants to obtain identification that reflects their gender identity, regardless of assigned birth sex or gender designation on previously-issued identity documents;</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>expand access and incorporate more members of Baltimore’s diverse community into the rich fabric of civic life; and</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>preserve the safety and privacy of all Baltimore City residents by ensuring that personal data gathered during the municipal identity card application process is destroyed or maintained confidentially.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>No expansion of identification requirements.</heading>
+          <para>
+            <num>(1)</num>
+            <text>By authorizing the creation of a municipal identity card program, the Mayor and City Council do not intend to expand identification requirements for access to basic services or exercise of constitutional rights.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>The program created by this subtitle is not to be used to require individuals to produce government-issued identification to access services and benefits where government-issued identification was not previously required, such as when registering to vote, casting a ballot, or accessing certain government buildings.</text>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-3" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-3">
+      <section>
+        <prefix>§</prefix>
+        <num>38-3</num>
+        <heading>Program administration.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>In general.</heading>
+          <text>BCIT shall administer the municipal identity card program with the assistance and cooperation of all other City agencies as needed.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Rules and regulations.</heading>
+          <text>Subject to Title 4 {“Administrative Procedure Act – Regulations”} of the <cite doc="City of Baltimore, Md., Code" path="|general">City General Provisions Article</cite>, BCIT adopt rules and regulations to carry out this subtitle, including:</text>
+          <para>
+            <num>(1)</num>
+            <text>the form of the application for a Baltimore City ID Card; and</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>the process by which an individual may apply for a Baltimore City ID Card.</text>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-4" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-4">
+      <section>
+        <prefix>§</prefix>
+        <num>38-4</num>
+        <heading>Issuance of identity cards.</heading>
+        <text>BCIT shall make a Baltimore City ID Card available to any resident of Baltimore City who can meet the requirements of the rules and regulations adopted pursuant to this subtitle for establishing their identity and residency, regardless of their race, color, creed, age, national origin, alienage or citizenship status, gender, sexual orientation, disability, marital status, partnership status, source of lawful income, housing status, status as a victim of domestic violence, status as a victim of sex offenses or stalking, or conviction or arrest record.</text>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-5" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-5">
+      <section>
+        <prefix>§</prefix>
+        <num>38-5</num>
+        <heading>Card content and design.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Content.</heading>
+          <para>
+            <num>(1)</num>
+            <text>A Baltimore City ID Card issued under this subtitle shall display the cardholder’s photograph, name, date of birth, a municipal identity card number unique to each card, and an expiration date.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>A Baltimore City ID Card issued under this subtitle shall display the cardholder’s gender as it is identified by the cardholder.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Secure design.</heading>
+          <text>Each Baltimore City ID Card issued under this subtitle shall be designed and produced with fraud and counterfeit deterring features.</text>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-6" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-6">
+      <section>
+        <prefix>§</prefix>
+        <num>38-6</num>
+        <reason>Reserved</reason>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-7" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-7">
+      <section>
+        <prefix>§</prefix>
+        <num>38-7</num>
+        <heading>Language assistance services.</heading>
+        <text>BCIT shall, consistent with all federal, State, and local laws, provide language assistance to address the needs of limited English proficient individuals in the administration of the municipal identity card program by implementing measures such as:</text>
+        <para>
+          <num>(1)</num>
+          <text>staff training,</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>community outreach, and</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>the use of language assistance tools.</text>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-8" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-8">
+      <section>
+        <prefix>§</prefix>
+        <num>38-8</num>
+        <heading>Eligibility for identity card.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Eligibility.</heading>
+          <text>A resident shall demonstrate eligibility for a Baltimore City ID Card by presenting:</text>
+          <para>
+            <num>(1)</num>
+            <text>proof of identity; and</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>proof of residency.</text>
+          </para>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Eligible identity documents.</heading>
+          <para>
+            <num>(1)</num>
+            <text>BCIT shall make available to the public a list of documents that demonstrate eligibility.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>The list shall establish eligibility according to a point system.</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>Eligibility shall be established by the submission of 1 or more documents that:</text>
+            <para>
+              <num>(i)</num>
+              <text>reach a combined threshold of 3 points;</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>include an applicant’s name; and</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>include an applicant’s date of birth.</text>
+            </para>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>An eligible document may be:</text>
+            <para>
+              <num>(i)</num>
+              <text>a primary identity document;</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>a secondary identity document, if the issuing organization:</text>
+              <para>
+                <num>(A)</num>
+                <text>specifies which information in the document has been verified by the organization;</text>
+              </para>
+              <para>
+                <num>(B)</num>
+                <text>specifies the criteria used to ensure that the provided information is accurate; and</text>
+              </para>
+              <para>
+                <num>(C)</num>
+                <text>outlines the steps the organization follows to perform and record verification of information on the document; or</text>
+              </para>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>a supporting identity document.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Points system.</heading>
+          <para>
+            <num>(1)</num>
+            <text>A primary identity document shall be valued at 3 points.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>A secondary identity document shall be valued at 2 points.</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>A supporting identity document shall be valued at 1 point.</text>
+          </para>
+        </para>
+        <para>
+          <num>(d)</num>
+          <heading>Residency.</heading>
+          <para>
+            <num>(1)</num>
+            <heading>Documents proving City residency.</heading>
+            <text>A document proving City residency shall:</text>
+            <para>
+              <num>(i)</num>
+              <text>be current or dated within the last 60 days;</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>include the applicant’s name; and</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>include the applicant’s current address.</text>
+            </para>
+          </para>
+          <para>
+            <num>(2)</num>
+            <heading>Residents experiencing homelessness.</heading>
+            <text>A resident experiencing homelessness may provide a letter or other record from a social services agency confirming:</text>
+            <para>
+              <num>(i)</num>
+              <text>residency; or</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>services provided in the prior 60 days.</text>
+            </para>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-10" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-10">
+      <section>
+        <prefix>§</prefix>
+        <num>38-10</num>
+        <heading>Confidentiality of application information.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>Documents not to be retained.</heading>
+          <text>Baltimore City may not retain originals or copies of documents provided by an applicant to prove their identity or residency for the purpose of obtaining a municipal ID card.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>Only de-identified information to be retained.</heading>
+          <para>
+            <num>(1)</num>
+            <text>BCIT may not retain or create lists of the names or addresses of municipal ID card applicants or holders.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>Any data or information about municipal ID card applicants or holders retained by BCIT shall be de-identified and incapable of being linked to a specific individual by name.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>Fraud prevention.</heading>
+          <text>BCIT shall develop a program to detect and prevent fraudulent use of municipal identity cards and may retain descriptive or demographic data tied to a particular ID card by card number as part of this fraud prevention program.</text>
+        </para>
+      </section>
+    </codify:replace>
+    <codify:replace path="1|§38-11" codified:doc="City of Baltimore, Md., Code" codified:path="1|§38-11">
+      <section>
+        <prefix>§</prefix>
+        <num>38-11</num>
+        <heading>Access to services.</heading>
+        <para>
+          <num>(a)</num>
+          <heading>City agencies required to accept City ID Cards.</heading>
+          <text>All municipal agencies and offices and all municipal employees, including law enforcement officers, shall accept a valid Baltimore City ID Card as proof of identity and residency.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <heading>City to encourage City ID Card acceptance and use.</heading>
+          <para>
+            <num>(1)</num>
+            <text>The City shall seek to expand the benefits associated with the municipal identity card by promoting the acceptance of the municipal identity card by banks and other public and private institutions.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>The City shall seek to encouraging all eligible persons to apply for the municipal identity card and may offer new benefits or privileges exclusively to those who possess a municipal identity card as an incentive to apply for a municipal identity card.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <heading>No new ID requirements.</heading>
+          <para>
+            <num>(1)</num>
+            <text>Except as otherwise provided in this subsection, Baltimore City agencies and officers may not require the possession of a municipal identity card where, as of July 1, 2017, identification was not already required to obtain City services.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>Agencies may require the possession of a municipal identity card to obtain benefits or privileges established after July 1, 2017 and offered exclusively to those who possess a municipal identity card as an incentive to apply for a municipal identity card.</text>
+          </para>
+        </para>
+      </section>
+    </codify:replace>
+  </section>
+</document>

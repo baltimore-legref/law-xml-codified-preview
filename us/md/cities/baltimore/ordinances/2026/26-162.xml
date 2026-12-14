@@ -1,0 +1,470 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="City of Balt., Md., Ord. 26-162" codify:doc="City of Baltimore, Md., Code">
+  <num type="law">26-162</num>
+  <num type="bill">26-0221</num>
+  <heading type="short">Department of Neighborhood Safety</heading>
+  <heading type="long">An Ordinance Concerning Department of Neighborhood Safety</heading>
+  <meta>
+    <stub/>
+    <introduced>2026-09-14</introduced>
+    <effective>2027-01-01</effective>
+    <citations>
+      <citation type="ord" url="./enacted/26-162.pdf">Ord. 26-162</citation>
+    </citations>
+    <history>
+      <vote date="2026-09-14" reading="first"/>
+      <vote date="2026-10-26" reading="second"/>
+      <enacted>2026-11-19</enacted>
+      <committee>Favorable, with Amendments</committee>
+    </history>
+  </meta>
+  <section>
+    <prefix>Section</prefix>
+    <num>1</num>
+    <codify:replace path="1|43to47" warning="false" codified:doc="City of Baltimore, Md., Code" codified:path="1|44to47">
+      <container name="44to47">
+        <prefix>Subtitles</prefix>
+        <num>44 to 47</num>
+        <reason>Reserved</reason>
+      </container>
+    </codify:replace>
+    <codify:insert path="1" after="42" codified:doc="City of Baltimore, Md., Code" codified:path="1|§43-1|annos">
+      <container>
+        <prefix>Subtitle</prefix>
+        <num>43</num>
+        <heading>Department of Neighborhood Safety</heading>
+        <section>
+          <prefix>§</prefix>
+          <num>43-1</num>
+          <heading>Definitions.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>In general.</heading>
+            <text>In this subtitle, the following terms have the meanings indicated.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Alternative response.</heading>
+            <para>
+              <num>(1)</num>
+              <heading>In general.</heading>
+              <text>“Alternative response” means an emergency service that provides support and intervention in situations that may not require Police or Fire Department presence.</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <heading>Inclusions.</heading>
+              <text>Situations that may not require Police or Fire Department presence include:</text>
+              <para>
+                <num>(i)</num>
+                <text>calls for disturbance, trespass, or lewdness;</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>behavioral health checks;</text>
+              </para>
+              <para>
+                <num>(iii)</num>
+                <text>emergency telemedicine access;</text>
+              </para>
+              <para>
+                <num>(iv)</num>
+                <text>continuity of care for an individual after they experience a health emergency; and</text>
+              </para>
+              <para>
+                <num>(v)</num>
+                <text>other public safety services that do not require the intervention of law enforcement.</text>
+              </para>
+            </para>
+          </para>
+          <para>
+            <num>(c)</num>
+            <heading>Comprehensive Violence Prevention Plan.</heading>
+            <text>“Comprehensive Violence Prevention Plan” means the City’s holistic plan to reduce violent crime.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <heading>Coordinated Neighborhood Stabilization Response.</heading>
+            <text>“Coordinated Neighborhood Stabilization Response” means a deployment of neighborhood safety personnel to proactively deliver support services to a community after a violent or disruptive event that has caused or has the potential to cause significant harm in a specific area.</text>
+          </para>
+          <para>
+            <num>(e)</num>
+            <heading>Department.</heading>
+            <text>“Department” means the Department of Neighborhood Safety.</text>
+          </para>
+          <para>
+            <num>(f)</num>
+            <heading>Executive Director.</heading>
+            <text>“Executive Director” means the Executive Director of the Department of Neighborhood Safety.</text>
+          </para>
+          <para>
+            <num>(g)</num>
+            <heading>Fire Department.</heading>
+            <text>“Fire Department” means the Baltimore City Fire Department, including all sworn dual-role firefighter and emergency medical services personnel.</text>
+          </para>
+          <para>
+            <num>(h)</num>
+            <heading>Group Violence Reduction Strategy.</heading>
+            <text>“Group Violence Reduction Strategy” means the City’s focused violence deterrence strategy, including:</text>
+            <para>
+              <num>(1)</num>
+              <text>violence reviews;</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>connecting individuals to services; and</text>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>focused enforcement and prosecution.</text>
+            </para>
+          </para>
+          <para>
+            <num>(i)</num>
+            <heading>Public safety.</heading>
+            <text>“Public safety” means the protection of the life, property, and well-being of individuals in the City through:</text>
+            <para>
+              <num>(1)</num>
+              <text>constitutional and ethical law enforcement;</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>crime prevention and reduction;</text>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>problem-solving;</text>
+            </para>
+            <para>
+              <num>(4)</num>
+              <text>partnership with communities; and</text>
+            </para>
+            <para>
+              <num>(5)</num>
+              <text>other services that promote safe and healthy neighborhoods.</text>
+            </para>
+          </para>
+          <para>
+            <num>(j)</num>
+            <heading>Victim services.</heading>
+            <text>“Victim services” means a program that supports the needs of a victim of a crime, an individual who is a relative or significant other of a victim of a crime, or a resident of a neighborhood that has experienced a violent or disruptive event that has caused or has the potential to cause significant harm in a specific area, including the provision of:</text>
+            <para>
+              <num>(1)</num>
+              <text>physical and mental health care;</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>temporary shelter; or</text>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>other support based on:</text>
+              <para>
+                <num>(i)</num>
+                <text>the needs of the individual; and</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>the nature of the crime.</text>
+              </para>
+            </para>
+          </para>
+          <para>
+            <num>(k)</num>
+            <heading>Violence intervention.</heading>
+            <text>“Violence intervention” means a program to prevent, reduce, or stop violent crime by providing to people who are committing or are at risk of committing violence:</text>
+            <para>
+              <num>(1)</num>
+              <text>mentorship and support;</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>conflict resolution, including but not limited to mediation by a neutral party of a dispute between two or more people to reach a mutually-agreed outcome and avoid the use of violence; and</text>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>other services as needed to address the root cause of the violent behavior.</text>
+            </para>
+          </para>
+          <para>
+            <num>(l)</num>
+            <heading>Violence review.</heading>
+            <text>“Violence review” means an examination of shootings and homicides connected to violent group activity, conducted by the Police Department in collaboration with the Department for the purpose of identifying individuals connected to violent group activity who may need:</text>
+            <para>
+              <num>(1)</num>
+              <text>engagement by law enforcement; or</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>the provision of violence intervention.</text>
+            </para>
+          </para>
+          <para>
+            <num>(m)</num>
+            <heading>Violent group.</heading>
+            <text>“Violent group” means 3 or more individuals who are willing to engage in violence on behalf of:</text>
+            <para>
+              <num>(1)</num>
+              <text>each other; or</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>the interests of the group as a whole.</text>
+            </para>
+          </para>
+          <para>
+            <num>(n)</num>
+            <heading>Youth diversion.</heading>
+            <text>“Youth diversion” means a program that aims to reduce crime and incarceration in partnership with the Department of Juvenile Services by providing behavioral health counseling, drug treatment, and education.</text>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>43-2</num>
+          <heading>Department established.</heading>
+          <text>There is a Baltimore City Department of Neighborhood Safety.</text>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>43-3</num>
+          <heading>Purpose.</heading>
+          <text>The purpose of the Department is to:</text>
+          <para>
+            <num>(1)</num>
+            <text>reduce violence and interpersonal conflict in the City;</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>respond to emergencies that may not require Police or Fire Department presence; and</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>improve public safety in the City by means that do not directly involve law enforcement.</text>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>43-4</num>
+          <heading>Powers and duties.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>Powers.</heading>
+            <text>The Department may:</text>
+            <para>
+              <num>(1)</num>
+              <text>in coordination with other organizations, provide or manage:</text>
+              <para>
+                <num>(i)</num>
+                <text>violence intervention services;</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>conflict resolution services;</text>
+              </para>
+              <para>
+                <num>(iii)</num>
+                <text>victim services; and</text>
+              </para>
+              <para>
+                <num>(iv)</num>
+                <text>youth diversion programs;</text>
+              </para>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>provide or facilitate access to grants for community organizations to prevent violence and conflict; and</text>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>manage alternative response by deploying non-law enforcement teams to eligible calls that do not require an immediate Police or public safety presence.</text>
+            </para>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Duties.</heading>
+            <text>The Department shall:</text>
+            <para>
+              <num>(1)</num>
+              <text>facilitate collaboration and communication between law enforcement, the Fire Department, City agencies, and community members to promote public safety in the City;</text>
+            </para>
+            <para>
+              <num>(2)</num>
+              <text>provide alternative response services;</text>
+            </para>
+            <para>
+              <num>(3)</num>
+              <text>execute the powers and duties provided in this section equitably, without discrimination on the basis of race, disability, national origin, housing status, or any class protected under federal, State, or City law;</text>
+            </para>
+            <para>
+              <num>(4)</num>
+              <text>train and coordinate alternative response personnel;</text>
+            </para>
+            <para>
+              <num>(5)</num>
+              <text>in a memorandum of understanding with the Police Department and the Fire Department, establish, in a manner consistent with applicable law:</text>
+              <para>
+                <num>(i)</num>
+                <text>criteria for screening and routing 911 calls for alternative response services to the Department;</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>procedures for the escalation of an alternative response call to other emergency services when needed; and</text>
+              </para>
+              <para>
+                <num>(iii)</num>
+                <text>data sharing among departments;</text>
+              </para>
+            </para>
+            <para>
+              <num>(6)</num>
+              <text>in a manner consistent with applicable law, facilitate the integration of alternative response services into the existing 911 emergency response system;</text>
+            </para>
+            <para>
+              <num>(7)</num>
+              <text>deploy Coordinated Neighborhood Stabilization Responses;</text>
+            </para>
+            <para>
+              <num>(8)</num>
+              <text>manage the City’s Group Violence Reduction Strategy;</text>
+            </para>
+            <para>
+              <num>(9)</num>
+              <text>provide support and services to returning citizens through the Office of Returning Citizens;</text>
+            </para>
+            <para>
+              <num>(10)</num>
+              <text>advise the Mayor and City Council on issues relevant to:</text>
+              <para>
+                <num>(i)</num>
+                <text>violence and the City’s Comprehensive Violence Prevention Plan;</text>
+              </para>
+              <para>
+                <num>(ii)</num>
+                <text>incarcerated individuals and services for returning citizens;</text>
+              </para>
+              <para>
+                <num>(iii)</num>
+                <text>support for victims of crimes; and</text>
+              </para>
+              <para>
+                <num>(iv)</num>
+                <text>alternative response services;</text>
+              </para>
+            </para>
+            <para>
+              <num>(11)</num>
+              <text>in accordance with federal, State, and City law, maintain the confidentiality of all health information obtained in the course of operations;</text>
+            </para>
+            <para>
+              <num>(12)</num>
+              <text>collect, analyze, and report data on performance and outcomes of Department operations to measure effectiveness and promote transparency and accountability; and</text>
+            </para>
+            <para>
+              <num>(13)</num>
+              <text>solicit community and stakeholder input on the activities and operations of the Department.</text>
+            </para>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>43-5</num>
+          <heading>Executive Director of the Department.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>In general.</heading>
+            <text>There is an Executive Director of the Department.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Duties.</heading>
+            <text>The Executive Director is responsible for the administration and oversight of the Department.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <heading>Appointment.</heading>
+            <text>The Executive Director is appointed by the Mayor in accordance with <cite doc="City of Baltimore, Md., Charter" path="IV|§6">Article IV, § 6 of the City Charter</cite>.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <heading>Salary.</heading>
+            <text>The Executive Director shall receive such salary as may be provided for in the Ordinance of Estimates.</text>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>43-6</num>
+          <heading>Staff and Budget.</heading>
+          <para>
+            <num>(a)</num>
+            <heading>Staff.</heading>
+            <text>The Department may employ staff in accordance with the Ordinance of Estimates.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <heading>Budget.</heading>
+            <text>The Department may expend funds authorized in the Ordinance of Estimates or any supplemental appropriations to further the provisions of this subtitle.</text>
+          </para>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>43-7</num>
+          <heading>Rules and regulations.</heading>
+          <text>Subject to Title 4 {“Administrative Procedure Act – Regulations”} of the <cite doc="City of Baltimore, Md., Code" path="|general">City General Provisions Article</cite>, the Executive Director shall adopt rules and regulations to carry out this subtitle.</text>
+        </section>
+        <section>
+          <prefix>§</prefix>
+          <num>43-8</num>
+          <heading>Annual report.</heading>
+          <text>On or before January 31 of each odd-numbered year, the Department shall submit to the Mayor and City Council an annual report for the previous calendar year that details:</text>
+          <para>
+            <num>(1)</num>
+            <text>the activities of the Department pursuant to its powers and duties provided in <cite doc="City of Baltimore, Md., Code" path="|1|§43-4">§ 43-4 {“Powers and duties”}</cite>;</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>the outcomes of the Department’s activities and programs, based on any performance metrics adopted by the Department; and</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>the Department’s legislative recommendations on how to better provide alternative emergency response services and protect public safety.</text>
+          </para>
+        </section>
+      </container>
+    </codify:insert>
+    <codify:replace path="8|§7-8|(29)" codified:doc="City of Baltimore, Md., Code" codified:path="8|§7-8|(29)">
+      <para>
+        <num>(29)</num>
+        <heading>Neighborhood Safety, Department of.</heading>
+        <para>
+          <num>(i)</num>
+          <text>Executive Director of the Department.</text>
+        </para>
+        <para>
+          <num>(ii)</num>
+          <text>All non-clerical employees of the Department.</text>
+        </para>
+      </para>
+    </codify:replace>
+    <codify:replace path="8|§7-8|(30)" codified:doc="City of Baltimore, Md., Code" codified:path="8|§7-8|(30)">
+      <para>
+        <num>(30)</num>
+        <heading>Older Adult Affairs and Advocacy, Office of.</heading>
+        <para>
+          <num>(i)</num>
+          <text>Members of the Commission on Aging, Resources, and Empowerment.</text>
+        </para>
+        <para>
+          <num>(ii)</num>
+          <text>Director of the Office.</text>
+        </para>
+        <para>
+          <num>(iii)</num>
+          <text>All Bureau Heads, Division Chiefs, and Administrators of the Office.</text>
+        </para>
+        <para>
+          <num>(iv)</num>
+          <text>All non-clerical employees of the Office.</text>
+        </para>
+      </para>
+    </codify:replace>
+  </section>
+</document>
