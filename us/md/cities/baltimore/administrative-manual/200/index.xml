@@ -13,7 +13,577 @@
   <xi:include href="./AM-200-5.xml"/>
   <xi:include href="./AM-200-8.xml"/>
   <xi:include href="./AM-200-12.xml"/>
-  <xi:include href="./AM-200-13.xml"/>
+  <section>
+    <prefix>Policy</prefix>
+    <num>AM-200-13</num>
+    <heading>Telework Policy</heading>
+    <text>The City of Baltimore (“City”) offers telework as a work alternative that benefits both employees and the City. Telework is a privilege, not a right. It does not change the terms and conditions of employment and must not interfere with operational needs or the delivery of City services. Americans with Disabilities Act (“ADA”) accommodations are governed separately under Reasonable Accommodations Policy, <cite path="§AM-203-5" doc="City of Balt., Md., Bd. of Estimates Submission SB-26-14575">AM-203-5</cite>, and are outside the scope of this Policy.</text>
+    <para name="scope">
+      <num>I.</num>
+      <heading>SCOPE</heading>
+      <text>This Policy applies to all eligible regular full-time and part-time employees who have satisfactory job performance. The purpose of this Policy is to outline the provisions of the Employee Telework Program (“ETP”) rules and procedures.</text>
+      <text>It is the intent of this Policy to:</text>
+      <para>
+        <num>A.</num>
+        <text>Establish that telework is a privilege, not a right. No employee is entitled or guaranteed the opportunity to telework or to the continuation of telework. All City employees who telework must have an approved Telework Agreement.</text>
+      </para>
+      <para>
+        <num>B.</num>
+        <text>Establish that a City Agency may have additional telework requirements, guidelines, or procedures, provided they are consistent with the terms of this Policy and the ETP.</text>
+      </para>
+      <para>
+        <num>C.</num>
+        <text>Establish that the ETP is intended to be cost-neutral. The City is not required to provide teleworking employees with materials or supplies needed to establish an alternate work location (ex: desk, chair, etc.) and assumes no responsibility for set-up or operating costs at an alternate work location.</text>
+      </para>
+      <para>
+        <num>D.</num>
+        <text>Establish that ADA accommodations do not fall within the scope of the ETP. The employee must contact their agency ADA coordinator to request an accommodation.</text>
+      </para>
+      <para>
+        <num>E.</num>
+        <text>Facilitate routine participation in the ETP for eligible employees, including Supervisors and Managers. Require that each Agency support the participation of eligible employees in the ETP.</text>
+      </para>
+      <para>
+        <num>F.</num>
+        <text>Increase the competitiveness of City employment in the labor market by establishing telework as a recruitment method to attract and retain skilled and talented employees.</text>
+      </para>
+      <para>
+        <num>G.</num>
+        <text>Provide healthy work environments to foster an engaged workforce better able to balance work and life commitments.</text>
+      </para>
+      <para>
+        <num>H.</num>
+        <text>Aid in the reduction of environmental impacts such as greenhouse gas emissions, fossil fuel consumption, air pollution and plastic waste.</text>
+      </para>
+      <para>
+        <num>I.</num>
+        <text>Encourage purposeful work that optimizes collaboration, prioritizes customer service, and promotes efficient and effective delivery of City services during teleworking and ensures the ability to function during a situation when the regular worksite is inaccessible.</text>
+      </para>
+    </para>
+    <para name="definitions">
+      <num>II.</num>
+      <heading>DEFINITIONS</heading>
+      <text>
+        <strong>
+          <em>Alternate Work Location –</em>
+        </strong>
+        <em> An approved work site other than the employee’s assigned main office location where official City business is performed.</em>
+      </text>
+      <text>
+        <strong>
+          <em>Emergency Telework –</em>
+        </strong>
+        <em> A type of telework that may be incorporated into an Agency’s Continuity of Operations Plan (“COOP”) to continue providing Agency services and responsibilities.</em>
+      </text>
+      <text>
+        <strong>
+          <em>Employee Telework Program –</em>
+        </strong>
+        <em> An official arrangement that allows employees to perform their job duties at an alternate location from their main office location.</em>
+      </text>
+      <text>
+        <strong>
+          <em>Expanded Telework Schedule –</em>
+        </strong>
+        <em> An approved schedule permitting telework beyond the standard citywide schedule, requested by an Agency Head, reviewed by Department of Human Resources (“DHR”), and approved by the City Administrator.</em>
+      </text>
+      <text>
+        <strong>
+          <em>Non-Routine Telework –</em>
+        </strong>
+        <em> A type of telework that is intended for employees that utilize an alternate work location occasionally or on an as needed basis.</em>
+      </text>
+      <text>
+        <strong>
+          <em>Routine Telework –</em>
+        </strong>
+        <em> A type of telework that is intended for employees who regularly and consistently use an alternate work location to complete their assigned work.</em>
+      </text>
+      <text><strong><em>Situational Telework</em></strong> – A type of telework that is intended for employees that utilize an alternate work location occasionally or on an as needed basis.</text>
+      <text>
+        <strong>
+          <em>Telework Agreement –</em>
+        </strong>
+        <em> The written agreement between the Supervisor and employee that details the terms and conditions of an eligible employee’s work away from their assigned main office location. Telework Agreements are required for eligible employees who are authorized to telework.</em>
+      </text>
+      <text>
+        <strong>
+          <em>Telework Coordinator –</em>
+        </strong>
+        <em> Serves as the agency liaison for ETP questions, compliance, and recordkeeping.</em>
+      </text>
+      <text>
+        <strong>
+          <em>Telework Program Manager –</em>
+        </strong>
+        <em> The DHR-designated lead administrator for the City’s ETP.</em>
+      </text>
+    </para>
+    <para name="eligibility">
+      <num>III.</num>
+      <heading>ELIGIBILITY</heading>
+      <text>All regular employees are eligible for the ETP unless excluded below. Eligibility does not guarantee the opportunity to telework; approval is at the discretion of the Supervisor and Agency Head.</text>
+      <para>
+        <num>A.</num>
+        <heading>Ineligible employees</heading>
+        <para>
+          <num>1.</num>
+          <text>An employee is not eligible to telework if their position requires:</text>
+          <para>
+            <num>A.</num>
+            <text>Continuous in-person customer service;</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Direct handling of secure materials determined inappropriate for telework by the Agency Head; or</text>
+          </para>
+          <para>
+            <num>C.</num>
+            <text>On-site activity that cannot be performed remotely.</text>
+          </para>
+        </para>
+        <para>
+          <num>2.</num>
+          <text>An employee is also ineligible if, within the prior 12 months, they have:</text>
+          <para>
+            <num>A.</num>
+            <text>Received a performance rating of “Not on Track” or “Improvement Needed” on any performance review; or otherwise demonstrated unsatisfactory job performance, as documented and determined by the employee’s supervisor or manager within the preceding twelve (12) months, regardless of whether a formal performance evaluation was conducted, prior to submitting a request to participate in the Telework Program;</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Been disciplined for excessive absenteeism; or</text>
+          </para>
+          <para>
+            <num>C.</num>
+            <text>Been disciplined for violation of the Technology Acceptable Use Policy, <cite path="§AM-118-1" doc="City of Balt., Md., Bd. of Estimates Submission SB-26-14575">AM-118-1</cite>.</text>
+          </para>
+        </para>
+      </para>
+    </para>
+    <para name="telework-agreement">
+      <num>IV.</num>
+      <heading>TELEWORK AGREEMENT</heading>
+      <para>
+        <num>A.</num>
+        <text>An approved Telework Agreement is required before any employee can begin teleworking. Agreements must be renewed annually and are not transferable between positions. A new agreement is required whenever an employee changes positions, regardless of Agency.</text>
+      </para>
+      <para>
+        <num>B.</num>
+        <text>The Telework Agreement may be terminated by either the Supervisor or the employee with two weeks’ written notice. Immediate termination applies in cases of security breach or Policy violation.</text>
+      </para>
+    </para>
+    <para name="terms-for-teleworking">
+      <num>V.</num>
+      <heading>TERMS FOR TELEWORKING</heading>
+      <para>
+        <num>A.</num>
+        <text>Employees that participate in the ETP acknowledge and agree to:</text>
+        <para>
+          <num>1.</num>
+          <text>Follow all provisions as outlined within this Policy and their approved Telework Agreement.</text>
+        </para>
+        <para>
+          <num>2.</num>
+          <text>Adhere to the approved telework schedule and work from an approved worksite.</text>
+        </para>
+        <para>
+          <num>3.</num>
+          <text>Seek prior approval for any deviation from the approved telework schedule, including overtime and compensatory time</text>
+        </para>
+        <para>
+          <num>4.</num>
+          <text>Remain accessible during scheduled work hours and respond to communications within timeframes set by their agency.</text>
+        </para>
+        <para>
+          <num>5.</num>
+          <text>Perform only official City duties during telework hours and not work for any other employer during scheduled telework.</text>
+        </para>
+        <para>
+          <num>6.</num>
+          <text>Maintain the same performance standards, confidentiality obligations, and conduct expectations as at the main office location.</text>
+        </para>
+        <para>
+          <num>7.</num>
+          <text>Not use telework as a substitute for dependent care or sick leave.</text>
+        </para>
+        <para>
+          <num>8.</num>
+          <text>Report any work interruption or job-related injury at the alternate work location to their Supervisor.</text>
+        </para>
+        <para>
+          <num>9.</num>
+          <text>Designate a specific workspace at the alternate location. Workers’ compensation liability is limited to that designated workspace.</text>
+        </para>
+        <para>
+          <num>10.</num>
+          <text>Not conduct in-person meetings with customers or colleagues at the alternate work location.</text>
+        </para>
+      </para>
+    </para>
+    <para name="equipment-and-technology">
+      <num>VI.</num>
+      <heading>EQUIPMENT AND TECHNOLOGY</heading>
+      <para>
+        <num>A.</num>
+        <text>Agencies are not obligated to purchase equipment to enable employees to telework. Equipment and supplies purchased by the Agency remain the property of the City and must be returned to the Agency upon request by Agency management or termination of a Telework Agreement. An employee must receive written authorization before bringing any Agency-owned equipment or supplies to an alternate work location.</text>
+      </para>
+      <para>
+        <num>B.</num>
+        <text>Agencies, after consultation with and approval by the Baltimore City Office of Information Technology (“BCIT”), have the discretion to provide equipment, software, or technology-related supplies, or allow employees to use their personal equipment while teleworking. Agencies providing equipment, software, or other supplies to teleworking employees must reasonably allocate those resources based on operational and workload needs.</text>
+      </para>
+      <para>
+        <num>C.</num>
+        <text>Employees that are assigned City equipment must use that equipment while teleworking and may not use personal equipment for City related business unless authorized by BCIT. Employees participating in the ETP and equipment used for teleworking purposes (both City issued and personal) are subject to Technology Acceptable Use Policy, <cite path="§AM-118-1" doc="City of Balt., Md., Bd. of Estimates Submission SB-26-14575">AM-118-1</cite> and any other applicable City policies and procedures.</text>
+      </para>
+      <para>
+        <num>D.</num>
+        <text>Personal equipment used for teleworking purposes is subject, but not limited to, the following conditions:</text>
+        <para>
+          <num>1.</num>
+          <text>The equipment must have up-to-date virus protection and licensing software.</text>
+        </para>
+        <para>
+          <num>2.</num>
+          <text>The employee is solely responsible for any repairs and maintenance of personal equipment.</text>
+        </para>
+        <para>
+          <num>3.</num>
+          <text>All City data and information must be stored on the City’s network and not on the personal equipment.</text>
+        </para>
+        <para>
+          <num>4.</num>
+          <text>The City does not assume any liability for loss, theft, damage, or wear of employee- owned equipment because of the telework-related activity.</text>
+        </para>
+      </para>
+      <para>
+        <num>E.</num>
+        <text>Employees using personal equipment to conduct telework-related activity subject their hard drive, software, or any other type of electronic storage media to the possibility of a lack of privacy, including the equipment being subpoenaed, due to legal action taken against or by the City.</text>
+      </para>
+    </para>
+    <para name="confidentiality-and-proprietary-information">
+      <num>VII.</num>
+      <heading>CONFIDENTIALITY AND PROPRIETARY INFORMATION</heading>
+      <para>
+        <num>A.</num>
+        <text>Employees must protect City information while teleworking and access, transport, store, or disclose confidential or proprietary information only as authorized by City Policy and BCIT security requirements. Further, duplicating or disclosing confidential or proprietary information, unless it serves as a business necessity, is strictly prohibited. When teleworking, employees are required to maintain the same confidentiality of all City information as they would at their main office location.</text>
+      </para>
+      <para>
+        <num>B.</num>
+        <text>Employees shall also take the necessary precautions to ensure that confidential and proprietary information is protected while in transit between the main office location and alternative work location.</text>
+      </para>
+      <para>
+        <num>C.</num>
+        <text>Failure to exercise due care in safeguarding the City’s confidential and proprietary information is a job performance matter and may result in disciplinary action, up to and including termination.</text>
+      </para>
+    </para>
+    <para name="training">
+      <num>VIII.</num>
+      <heading>TRAINING</heading>
+      <text>Each Agency Head shall ensure that all employees eligible to participate in the telework program and all Supervisors/Managers of teleworkers participate in a telework training program offered by the agency or the telework training program offered by DHR. Employees eligible to telework must successfully complete the telework training prior to entering a Telework Agreement.</text>
+    </para>
+    <para name="roles-and-responsibilities">
+      <num>IX.</num>
+      <heading>ROLES AND RESPONSIBILITIES</heading>
+      <para>
+        <num>A.</num>
+        <text><strong>Employee Responsibilities – </strong>Participation in the ETP is voluntary, requires management approval, and must comply with this Policy. Employees must complete DHR’s telework training and submit a Telework Agreement annually. Approved employees must:</text>
+        <para>
+          <num>1.</num>
+          <text>Perform only official duties during scheduled telework, including using City resources only for official City business. Employees may not engage in activities while teleworking that would not be permitted at the onsite workplace. Teleworking employees may utilize appropriate leave options for personal business, as they would at the onsite workplace.</text>
+        </para>
+        <para>
+          <num>2.</num>
+          <text>Respond to all emails, phone calls or other established methods of communication within a time frame as designated by their Agency (example: an Agency may require an employee to respond within one (1) hour).</text>
+        </para>
+        <para>
+          <num>3.</num>
+          <text>Follow all applicable policies, rules, laws, procedures, regulations, codes, and directives to ensure the security and confidentiality of all City documents and records.</text>
+        </para>
+        <para>
+          <num>4.</num>
+          <text>Follow all applicable policies, rules, laws, procedures, regulations, codes, and directives related to workplace conduct and performance.</text>
+        </para>
+        <para>
+          <num>5.</num>
+          <text>Continue to provide internal and external customer service and maintain the normal functions and performance standards of City government.</text>
+        </para>
+        <para>
+          <num>6.</num>
+          <text>Maintain a level of performance that meets the expectations and timelines for completing all assignments and tasks associated with the position.</text>
+        </para>
+        <para>
+          <num>7.</num>
+          <text>Maintain safe working conditions at their alternative work location as the employee would at their main office location.</text>
+        </para>
+        <para>
+          <num>8.</num>
+          <text>Report any work interruption while at the alternative work location. If the interruption requires the employee to work at the main office instead of teleworking, the employee must immediately notify their Supervisor/Manager.</text>
+        </para>
+        <para>
+          <num>9.</num>
+          <text>Report any job-related injury at their alternative work location to their direct Supervisor in accordance with the established procedures outlined in the Job-Related Injury and Illness Policy, <cite path="§AM-204-10" doc="City of Balt., Md., Bd. of Estimates Submission SB-26-14575">AM-204-10</cite>.</text>
+        </para>
+        <para>
+          <num>10.</num>
+          <text>Not use telework as a substitution for the appropriate use of sick leave unless in accordance with City protected leave policies.</text>
+        </para>
+        <para>
+          <num>11.</num>
+          <text>Notify their Supervisor of changes needed to their Telework Agreement, including work location or schedule</text>
+        </para>
+      </para>
+      <para>
+        <num>B.</num>
+        <heading>Supervisor/Manager Responsibilities.</heading>
+        <text>The employee’s immediate Supervisor reviews Telework Agreements and provides an initial approval or denial, and manages employee participation in the ETP. Supervisors must:</text>
+        <para>
+          <num>1.</num>
+          <text>Review and submit the eligible employee’s Telework Agreement to the Agency’s Telework Coordinator, including denied requests with written reasons and supporting documentation.</text>
+        </para>
+        <para>
+          <num>2.</num>
+          <text>Complete DHR’s telework training program as well as any trainings that may be required for Supervisor s of teleworking employees.</text>
+        </para>
+        <para>
+          <num>3.</num>
+          <text>Apply ETP policies and procedures related to teleworking consistently and equitably with their work unit.</text>
+        </para>
+        <para>
+          <num>4.</num>
+          <text>Determine telework days based on business needs, workload, and office coverage.</text>
+        </para>
+        <para>
+          <num>5.</num>
+          <text>Monitor performance, availability, and compliance to maintain productivity, customer service, and operations without unnecessary costs or added workload for onsite employees.</text>
+        </para>
+        <para>
+          <num>6.</num>
+          <text>Honor approved Telework Agreements and perform standard Supervisory duties, including assigning work, reviewing time and attendance, approving leave, providing guidance, and evaluating results.</text>
+        </para>
+      </para>
+      <para>
+        <num>C.</num>
+        <heading>Agency Responsibilities.</heading>
+        <text>The roles involved in the ETP at Agencies include, but are not limited to:</text>
+        <para>
+          <num>1.</num>
+          <heading>Agency’s Telework Coordinator</heading>
+          <para>
+            <num>A.</num>
+            <text>Oversee the Agency’s telework agreement process and serve as the primary point of contact for Agency employees who have questions or concerns about the ETP.</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Review Telework Agreements for compliance with City Policy and coordinate with Agency HR to ensure completion and proper recordkeeping.</text>
+          </para>
+          <para>
+            <num>C.</num>
+            <text>Maintain a centralized, up-to-date record of all approved Telework Agreements across the Agency.</text>
+          </para>
+          <para>
+            <num>D.</num>
+            <text>Notify Agency employees of their eligibility to telework.</text>
+          </para>
+          <para>
+            <num>E.</num>
+            <text>Provide copies of all Telework Agreements and Agency’s telework procedures to the DHR Telework Program Manager.</text>
+          </para>
+          <para>
+            <num>F.</num>
+            <text>Assist the City’s Telework Program Manager with the compilation of metrics to assess the effectiveness of the Agency’s telework arrangements.</text>
+          </para>
+          <para>
+            <num>G.</num>
+            <text>Provide an annual report detailing the number of employees teleworking, their job classifications, and aggregated data about the successes, challenges, and best practices identified in the telework program, to the City’s Telework Program Manager.</text>
+          </para>
+        </para>
+        <para>
+          <num>2.</num>
+          <heading>Agency Head.</heading>
+          <para>
+            <num>A.</num>
+            <text>Establish a procedure under which eligible employees may request approval to telework.</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Appoint a designee within the Agency as a Telework Coordinator.</text>
+          </para>
+          <para>
+            <num>C.</num>
+            <text>Periodically evaluate the effectiveness of telework in the Agency, either directly or through a designee.</text>
+          </para>
+          <para>
+            <num>D.</num>
+            <text>Request any exceptions to the Telework schedule through DHR, to be approved by the City Administrator, before implementation.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>D.</num>
+        <heading>City Responsibilities.</heading>
+        <text>The roles involved in the ETP process at the City level include, but are not limited to:</text>
+        <para>
+          <num>1.</num>
+          <heading>Department of Human Resources</heading>
+          <para>
+            <num>A.</num>
+            <text>Designate, through the Director of Human Resources, a City Telework Program Manager to serve as the lead administrator of the City’s ETP.</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Maintain official record of all Citywide telework documents.</text>
+          </para>
+        </para>
+        <para>
+          <num>2.</num>
+          <heading>City Administrator</heading>
+          <para>
+            <num>A.</num>
+            <text>Establish and revise as needed, the standard citywide telework schedule, with which all Agencies must comply.</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Review and approve exceptions to the standard telework schedule at the request of an Agency Head and upon DHR’s recommendation.</text>
+          </para>
+        </para>
+        <para>
+          <num>3.</num>
+          <heading>Baltimore City Office of Information and Technology</heading>
+          <para>
+            <num>A.</num>
+            <text>Periodically review the ETP to ensure that it complies with current technology standards and policies.</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Provide technical assistance to employees participating in the ETP.</text>
+          </para>
+        </para>
+      </para>
+    </para>
+    <para name="program-overview">
+      <num>X.</num>
+      <heading>PROGRAM OVERVIEW</heading>
+      <para>
+        <num>A.</num>
+        <heading>Establishing ETP Arrangements.</heading>
+        <text>Routine and non-routine telework require Supervisory approval and an approved Telework Agreement. Arrangements must support City and Agency operational needs and comply with the citywide schedule established by the City Administrator. Schedule exceptions require approval through the process outlined in this Policy.</text>
+      </para>
+      <para>
+        <num>B.</num>
+        <heading>Telework Scheduling</heading>
+        <para>
+          <num>1.</num>
+          <heading>Standard Schedule</heading>
+          <para>
+            <num>A.</num>
+            <text>The City Administrator establishes and revises, as needed, the standard citywide telework schedule. Agencies must comply with the current schedule as set by the City Administrator.</text>
+            <para>
+              <num>a.</num>
+              <text>Effective January 1, 2027, the standard citywide schedule requires at least four (4) onsite workdays per week, with up to one (1) approved telework day, subject to employee eligibility and operational needs.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>2.</num>
+          <heading>Emergencies</heading>
+          <para>
+            <num>A.</num>
+            <text>During an emergency or worksite closure, the City Administrator or Agency Head is authorized to approve temporary telework arrangements that differ from the standard citywide schedule and regular Telework Agreement requirements. Agencies must follow the emergency directive and applicable continuity of operations procedures.</text>
+          </para>
+        </para>
+        <para>
+          <num>3.</num>
+          <heading>Supervisor Discretion</heading>
+          <para>
+            <num>A.</num>
+            <text>Supervisors determine telework days based on job duties, workload, office coverage, and service needs. Schedules are staggered or rotated equitably among eligible employees. Supervisors reevaluate telework arrangements as needed when operational needs or job responsibilities change.</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Supervisors are authorized to require employees to work on-site on a scheduled telework day when operational needs require it, on an occasional basis. If on-site presence is required frequently, the Supervisor should reassess whether the position is compatible with telework. Employees on an approved Telework Agreement must be able to report to their main office within the timeframe prescribed by their Agency if directed to do so.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>C.</num>
+        <heading>Expanded Telework Schedule</heading>
+        <para>
+          <num>1.</num>
+          <heading>Agency Head Discretion</heading>
+          <para>
+            <num>A.</num>
+            <text>Determine which positions have documented operational requirements that prevent compliance with the standard citywide schedule.</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Request an expanded telework schedule (more than the standard citywide schedule) for those positions by submitting requests to DHR for approval by the City Administrator.</text>
+          </para>
+          <para>
+            <num>C.</num>
+            <text>Document approved expanded schedules in individual Telework Agreements.</text>
+          </para>
+        </para>
+        <para>
+          <num>2.</num>
+          <heading>Approval and Renewal</heading>
+          <para>
+            <num>A.</num>
+            <text>Expanded telework schedules are valid only for the period approved by the City Administrator.</text>
+          </para>
+          <para>
+            <num>B.</num>
+            <text>Renewals require DHR review and City Administrator approval.</text>
+          </para>
+          <para>
+            <num>C.</num>
+            <text>Upon expiration or termination, employees must return to the standard citywide schedule unless another approved arrangement applies.</text>
+            <para>
+              <num>a.</num>
+              <text>Agency Heads must notify DHR of changes affecting the basis for approval.</text>
+            </para>
+          </para>
+        </para>
+      </para>
+    </para>
+    <para name="compliance">
+      <num>XI.</num>
+      <heading>COMPLIANCE</heading>
+      <text>Violation of this Policy may result in disciplinary action, up to and including termination of employment. All employees are required to promptly report violations of this Policy to the Agency Human Resources Practitioners.</text>
+    </para>
+    <para name="authority">
+      <num>XII.</num>
+      <heading>AUTHORITY</heading>
+      <text>This Policy was issued pursuant to <cite path="§AM-002-1" doc="City of Balt., Md., Bd. of Estimates Submission SB-26-14575">AM-002-1</cite> and 002-1-2 Administrative Manual wherein the Department of Human Resources recommended changes to the Administrative Manual to the Board of Estimates for approval.</text>
+    </para>
+    <para name="interpretation">
+      <num>XIII.</num>
+      <heading>INTERPRETATION</heading>
+      <text>The Department of Human Resources reserves the right to revise or eliminate this Policy at any time. The City’s Board of Estimates reserves the right to approve proposed Policy revisions or eliminations as determined by the Department of Human Resources.</text>
+    </para>
+    <annotations>
+      <annotation type="History" effective="2017-12-13" display="true">December 13, 2017</annotation>
+      <annotation type="History" effective="2023-12-13" display="true">December 13, 2023</annotation>
+      <annotation type="History" effective="2026-12-16" display="true">December 16, 2026</annotation>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-118-1" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-200-1" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-200-2" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-200-13-1" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-200-13-2" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-203-2" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-203-5" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-204-10" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-204-14" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-205-10" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-228-1" type="Related Policies"/>
+      <annotation doc="City of Baltimore Administrative Manual" path="§AM-301-10" type="Related Policies"/>
+      <annotation app="0001-01-02" doc="Editor Action 2026-11-02" eff="0001-01-02" path="" target-path="|200|AM-204-23" type="History" display="false"/>
+      <annotation app="0001-01-02" doc="Editor Action 2026-11-02" eff="0001-01-02" path="" target-path="|200|AM-204-24" type="History" display="false"/>
+      <annotation app="0001-01-02" doc="Editor Action 2026-11-02" eff="0001-01-02" path="" target-path="|200|AM-204-26" type="History" display="false"/>
+      <annotation app="0001-01-02" doc="Editor Action 2026-11-02" eff="0001-01-02" path="" target-path="|200|AM-204-29" type="History" display="false"/>
+      <annotation app="0001-01-02" doc="Editor Action 2026-11-02" eff="0001-01-02" path="" target-path="|200" type="History" display="false"/>
+      <annotation app="2026-12-16" doc="City of Balt., Md., Bd. of Estimates Submission SB-26-14575" eff="2026-12-16" path="" target-path="|200|AM-200-13" type="History" display="false"/>
+    </annotations>
+  </section>
   <xi:include href="./AM-200-13-1.xml"/>
   <xi:include href="./AM-200-13-2.xml"/>
   <xi:include href="./AM-201-1.xml"/>
